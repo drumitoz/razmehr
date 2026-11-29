@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-28a",
+  "version": "2026-11-29a",
   "files": [
+    "beauty-news-2026-11-29.js",
     "beauty-news-2026-11-28.js",
     "beauty-news-2026-11-27.js",
     "beauty-news-2026-11-26.js",
@@ -67,102 +68,102 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
-    "mcqueen-pre-fall-studio-2027",
+    "victoria-beckham-pre-fall-2027",
     "kipetaka-koroba-pinwheel-braids-2026",
     "olivia-colman-dark-brunette-premiere-2026"
   ],
   "latestStoryIds": [
-    "mcqueen-pre-fall-studio-2027",
+    "victoria-beckham-pre-fall-2027",
     "kipetaka-koroba-pinwheel-braids-2026",
     "olivia-colman-dark-brunette-premiere-2026"
   ],
-  "latestLabel": "منتخب ۷ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۸ آذر ۱۴۰۵",
   "ticker": [
-    "تیم استودیوی مک‌کوئین پیش‌پاییز ۲۰۲۷ را با خیاطی تیز، گل‌های فلزی و بازی با ظاهر مواد ساخته است",
+    "ویکتوریا بکام پیش‌پاییز ۲۰۲۷ را با خیاطی سبک، پارچه‌های روان و پالت خردلی، زیتونی و دارچینی ساخته است",
     "کیپتاکا و کُروبا با رشد جست‌وجو و اجرای هندسی تازه، موج جدید بافت‌های چرخ‌دنده‌ای را شکل داده‌اند",
     "اولیویا کلمن ظاهر نقره‌ای ماه گذشته را با قهوه‌ای بسیار تیره و رگه‌های سرد عوض کرد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۷ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۷ آذر"
+    "date": "۸ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۸ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 28 November 2026",
+      "latestLabel": "Editor’s picks · 29 November 2026",
       "ticker": [
-        "McQueen’s studio team shapes Pre-Fall 2027 through sharp tailoring, metallic flowers and material misdirection",
+        "Victoria Beckham shapes Pre-Fall 2027 through lightweight tailoring, fluid fabrics and mustard, olive and cinnamon tones",
         "Kipetaka and Koroba are shaping a new pinwheel-braid wave through rising searches and fresh geometric styling",
         "Olivia Colman replaces last month’s silver look with an intensely dark brunette and cool silver threads"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "28 November 2026",
-        "updated": "Updated 28 November"
+        "date": "29 November 2026",
+        "updated": "Updated 29 November"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 28 Kasım 2026",
+      "latestLabel": "Editörün seçtikleri · 29 Kasım 2026",
       "ticker": [
-        "McQueen stüdyo ekibi Pre-Fall 2027’yi keskin terzilik, metalik çiçekler ve malzeme oyunlarıyla kurdu",
+        "Victoria Beckham Pre-Fall 2027’yi hafif terzilik, akışkan kumaşlar ve hardal, zeytin, tarçın tonlarıyla kurdu",
         "Kipetaka ve Koroba, artan aramalar ve yeni geometrik yorumlarla çark örgülerinde yeni bir dalga yaratıyor",
         "Olivia Colman geçen ayki gümüş görünümünü yoğun koyu kahve ve soğuk gümüş tellerle değiştirdi"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "28 Kasım 2026",
-        "updated": "Güncelleme: 28 Kasım"
+        "date": "29 Kasım 2026",
+        "updated": "Güncelleme: 29 Kasım"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٢٨ نوفمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٢٩ نوفمبر ٢٠٢٦",
       "ticker": [
-        "يصوغ فريق استوديو ماكوين مجموعة ما قبل خريف ٢٠٢٧ بخياطة حادة وزهور معدنية وخدع في مظهر الخامات",
+        "تصوغ فيكتوريا بيكهام ما قبل خريف ٢٠٢٧ بخياطة خفيفة وأقمشة انسيابية ودرجات الخردلي والزيتوني والقرفة",
         "تصنع كيبيتاكا وكوروبا موجة جديدة من الضفائر الدوّارة مع نمو البحث والتصفيفات الهندسية الحديثة",
         "تستبدل أوليفيا كولمان إطلالتها الفضية الشهر الماضي ببني داكن جداً وخصلات فضية باردة"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٢٨ نوفمبر ٢٠٢٦",
-        "updated": "تحديث: ٢٨ نوفمبر"
+        "date": "٢٩ نوفمبر ٢٠٢٦",
+        "updated": "تحديث: ٢٩ نوفمبر"
       }
     }
   },
   "homeStories": [
     {
-      "id": "mcqueen-pre-fall-studio-2027",
+      "id": "victoria-beckham-pre-fall-2027",
       "category": "fashion global-event collection tailoring",
       "tag": "مجموعه جهانی مد",
-      "title": "مک‌کوئین در دوره گذار؛ پیش‌پاییز ۲۰۲۷ با گل‌های فلزی",
-      "shortTitle": "پیش‌پاییز ۲۰۲۷ مک‌کوئین",
-      "summary": "مک‌کوئین (McQueen) مجموعه پیش‌پاییز ۲۰۲۷ را با طراحی جمعی استودیو، خیاطی تیز، گل‌های شیپوری فلزی و بازی‌های فریبنده با جنس پارچه معرفی کرد؛ مجموعه‌ای که زبان خانه را در فاصله میان دو مدیر خلاق نگه می‌دارد.",
+      "title": "پیش‌پاییز ۲۰۲۷ ویکتوریا بکام؛ ظرافت کاربردی با رنگ‌های خاکی",
+      "shortTitle": "پیش‌پاییز ۲۰۲۷ ویکتوریا بکام",
+      "summary": "ویکتوریا بکام (Victoria Beckham) مجموعه پیش‌پاییز ۲۰۲۷ را با خیاطی سبک، پارچه‌های روان و پالت خردلی، زیتونی و دارچینی معرفی کرد؛ مجموعه‌ای که لباس روزمره شهری را به‌جای نمایش پرهیاهو در مرکز می‌گذارد.",
       "date": "۶ آذر ۱۴۰۵",
-      "image": "img/beauty-news-mcqueen-pre-fall-2027.jpg",
-      "alt": "نمای بسته مدل مک‌کوئین با کت مشکی کاملاً پوشیده و گل‌دوزی فلزی برجسته",
+      "image": "img/beauty-news-victoria-beckham-pre-fall-2027.jpg",
+      "alt": "نمای نزدیک مدل ویکتوریا بکام با کت خردلی روی تاپ آبی و کیف قهوه‌ای در مجموعه پیش‌پاییز ۲۰۲۷",
       "locales": {
         "en": {
           "tag": "Global fashion collection",
-          "title": "McQueen in transition: Pre-Fall 2027 blooms in metal",
-          "shortTitle": "McQueen Pre-Fall 2027",
-          "summary": "McQueen unveiled Pre-Fall 2027 through a collective studio effort, combining sharp tailoring, metallic calla lilies and deceptive material treatments in a collection that carries the house language between creative directors.",
+          "title": "Victoria Beckham Pre-Fall 2027: practical elegance in earthy tones",
+          "shortTitle": "Victoria Beckham Pre-Fall 2027",
+          "summary": "Victoria Beckham presented Pre-Fall 2027 through lightweight tailoring, fluid fabrics and a mustard, olive and cinnamon palette, centring polished city clothes rather than runway spectacle.",
           "date": "27 November 2026",
-          "alt": "Close view of a McQueen model in a fully covered black suit with prominent metallic floral embroidery"
+          "alt": "Close view of a Victoria Beckham model in a mustard coat over a blue top with a brown bag in the Pre-Fall 2027 collection"
         },
         "tr": {
           "tag": "Küresel moda koleksiyonu",
-          "title": "Geçiş döneminde McQueen: Pre-Fall 2027 metal çiçeklerle açıyor",
-          "shortTitle": "McQueen Pre-Fall 2027",
-          "summary": "McQueen, Pre-Fall 2027 koleksiyonunu stüdyo ekibinin ortak çalışmasıyla tanıttı; keskin terzilik, metalik kala zambakları ve malzemeyi yanıltıcı biçimde dönüştüren işlemler, yaratıcı direktörler arasındaki dönemde evin dilini taşıyor.",
+          "title": "Victoria Beckham Pre-Fall 2027: toprak tonlarında gündelik zarafet",
+          "shortTitle": "Victoria Beckham Pre-Fall 2027",
+          "summary": "Victoria Beckham, Pre-Fall 2027 koleksiyonunda hafif terziliği, akışkan kumaşları ve hardal, zeytin ile tarçın tonlarını bir araya getirerek gösterişten çok rafine şehir giyimine odaklandı.",
           "date": "27 Kasım 2026",
-          "alt": "Tamamen kapalı siyah takım ve belirgin metalik çiçek işlemesiyle McQueen modelinin yakın görünümü"
+          "alt": "Pre-Fall 2027 koleksiyonunda mavi üst üzerine hardal renkli palto ve kahverengi çanta taşıyan Victoria Beckham modelinin yakın görünümü"
         },
         "ar": {
           "tag": "مجموعة أزياء عالمية",
-          "title": "ماكوين في مرحلة انتقالية: ما قبل خريف ٢٠٢٧ يزهر بالمعدن",
-          "shortTitle": "ماكوين ما قبل خريف ٢٠٢٧",
-          "summary": "قدمت ماكوين مجموعة ما قبل خريف ٢٠٢٧ بعمل جماعي من فريق الاستوديو، جامعاً بين الخياطة الحادة وزنابق الكالا المعدنية ومعالجات توهم العين بخامات مختلفة، لتحمل لغة الدار بين مديرين إبداعيين.",
+          "title": "فيكتوريا بيكهام لما قبل خريف ٢٠٢٧: أناقة عملية بألوان ترابية",
+          "shortTitle": "فيكتوريا بيكهام لما قبل خريف ٢٠٢٧",
+          "summary": "قدمت فيكتوريا بيكهام مجموعة ما قبل خريف ٢٠٢٧ بخياطة خفيفة وأقمشة انسيابية ولوحة من الخردلي والزيتوني والقرفة، واضعة ملابس المدينة المصقولة قبل استعراض المنصة الصاخب.",
           "date": "٢٧ نوفمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لعارض ماكوين ببدلة سوداء محتشمة بالكامل وتطريز زهري معدني بارز"
+          "alt": "لقطة قريبة لعارضة فيكتوريا بيكهام بمعطف خردلي فوق بلوزة زرقاء مع حقيبة بنية ضمن مجموعة ما قبل خريف ٢٠٢٧"
         }
       }
     },
@@ -241,6 +242,6 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-11-28a"
+  "homeStoriesVersion": "2026-11-29a"
 }
 
