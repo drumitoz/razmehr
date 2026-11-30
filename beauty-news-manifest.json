@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-29a",
+  "version": "2026-11-30a",
   "files": [
+    "beauty-news-2026-11-30.js",
     "beauty-news-2026-11-29.js",
     "beauty-news-2026-11-28.js",
     "beauty-news-2026-11-27.js",
@@ -68,68 +69,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "selena-gomez-winter-manicure-trio-2026",
     "victoria-beckham-pre-fall-2027",
-    "kipetaka-koroba-pinwheel-braids-2026",
-    "olivia-colman-dark-brunette-premiere-2026"
+    "kipetaka-koroba-pinwheel-braids-2026"
   ],
   "latestStoryIds": [
+    "selena-gomez-winter-manicure-trio-2026",
     "victoria-beckham-pre-fall-2027",
-    "kipetaka-koroba-pinwheel-braids-2026",
-    "olivia-colman-dark-brunette-premiere-2026"
+    "kipetaka-koroba-pinwheel-braids-2026"
   ],
-  "latestLabel": "منتخب ۸ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۹ آذر ۱۴۰۵",
   "ticker": [
+    "سلنا گومز سه پرداخت زمستانی مانیکور را کنار هم گذاشته است: صورتی شیری، قرمز دودی و نقره‌ای مذاب",
     "ویکتوریا بکام پیش‌پاییز ۲۰۲۷ را با خیاطی سبک، پارچه‌های روان و پالت خردلی، زیتونی و دارچینی ساخته است",
-    "کیپتاکا و کُروبا با رشد جست‌وجو و اجرای هندسی تازه، موج جدید بافت‌های چرخ‌دنده‌ای را شکل داده‌اند",
-    "اولیویا کلمن ظاهر نقره‌ای ماه گذشته را با قهوه‌ای بسیار تیره و رگه‌های سرد عوض کرد"
+    "کیپتاکا و کُروبا با رشد جست‌وجو و اجرای هندسی تازه، موج جدید بافت‌های چرخ‌دنده‌ای را شکل داده‌اند"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۸ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۸ آذر"
+    "date": "۹ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۹ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 29 November 2026",
+      "latestLabel": "Editor’s picks · 30 November 2026",
       "ticker": [
+        "Selena Gomez moves through three winter nail finishes: milky pink, smoky red and molten silver",
         "Victoria Beckham shapes Pre-Fall 2027 through lightweight tailoring, fluid fabrics and mustard, olive and cinnamon tones",
-        "Kipetaka and Koroba are shaping a new pinwheel-braid wave through rising searches and fresh geometric styling",
-        "Olivia Colman replaces last month’s silver look with an intensely dark brunette and cool silver threads"
+        "Kipetaka and Koroba are shaping a new pinwheel-braid wave through rising searches and fresh geometric styling"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "29 November 2026",
-        "updated": "Updated 29 November"
+        "date": "30 November 2026",
+        "updated": "Updated 30 November"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 29 Kasım 2026",
+      "latestLabel": "Editörün seçtikleri · 30 Kasım 2026",
       "ticker": [
+        "Selena Gomez kış için üç tırnak bitişini bir araya getiriyor: sütlü pembe, dumanlı kırmızı ve erimiş gümüş",
         "Victoria Beckham Pre-Fall 2027’yi hafif terzilik, akışkan kumaşlar ve hardal, zeytin, tarçın tonlarıyla kurdu",
-        "Kipetaka ve Koroba, artan aramalar ve yeni geometrik yorumlarla çark örgülerinde yeni bir dalga yaratıyor",
-        "Olivia Colman geçen ayki gümüş görünümünü yoğun koyu kahve ve soğuk gümüş tellerle değiştirdi"
+        "Kipetaka ve Koroba, artan aramalar ve yeni geometrik yorumlarla çark örgülerinde yeni bir dalga yaratıyor"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "29 Kasım 2026",
-        "updated": "Güncelleme: 29 Kasım"
+        "date": "30 Kasım 2026",
+        "updated": "Güncelleme: 30 Kasım"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٢٩ نوفمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٣٠ نوفمبر ٢٠٢٦",
       "ticker": [
+        "تجمع سيلينا غوميز ثلاث لمسات شتوية للأظافر: وردياً حليبياً وأحمر دخانياً وفضياً منصهراً",
         "تصوغ فيكتوريا بيكهام ما قبل خريف ٢٠٢٧ بخياطة خفيفة وأقمشة انسيابية ودرجات الخردلي والزيتوني والقرفة",
-        "تصنع كيبيتاكا وكوروبا موجة جديدة من الضفائر الدوّارة مع نمو البحث والتصفيفات الهندسية الحديثة",
-        "تستبدل أوليفيا كولمان إطلالتها الفضية الشهر الماضي ببني داكن جداً وخصلات فضية باردة"
+        "تصنع كيبيتاكا وكوروبا موجة جديدة من الضفائر الدوّارة مع نمو البحث والتصفيفات الهندسية الحديثة"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٢٩ نوفمبر ٢٠٢٦",
-        "updated": "تحديث: ٢٩ نوفمبر"
+        "date": "٣٠ نوفمبر ٢٠٢٦",
+        "updated": "تحديث: ٣٠ نوفمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "selena-gomez-winter-manicure-trio-2026",
+      "category": "celebrity-beauty nails manicure seasonal-trend",
+      "tag": "مانیکور سلبریتی",
+      "title": "سه مانیکور سلنا گومز (Selena Gomez)؛ از قرمز دودی تا نقره‌ای مذاب",
+      "shortTitle": "سه مانیکور زمستانی سلنا گومز",
+      "summary": "سلنا گومز (Selena Gomez) در یک مجموعه عکس تازه، سه پرداخت متفاوت برای ناخن‌های زمستانی نشان داد: صورتی شیری و شفاف، قرمز دودی و براق، و نقره‌ای فلزی با ظاهر مذاب.",
+      "date": "۸ آذر ۱۴۰۵",
+      "image": "img/beauty-news-selena-gomez-holiday-manicures-2026.jpg",
+      "alt": "سلنا گومز با کت مشکی و مانیکور قرمز دودی براق و فرم بادامی در عکس آینه‌ای",
+      "locales": {
+        "en": {
+          "tag": "Celebrity manicure",
+          "title": "Selena Gomez’s winter manicure trio: smoky red, milky pink and molten silver",
+          "shortTitle": "Selena Gomez’s winter manicure trio",
+          "summary": "In a new photo carousel, Selena Gomez showed three distinct winter nail finishes: translucent milky pink, glossy smoky red and a liquid-looking metallic silver.",
+          "date": "29 November 2026",
+          "alt": "Selena Gomez in a black blazer showing a glossy almond-shaped smoky red manicure in a mirror selfie"
+        },
+        "tr": {
+          "tag": "Ünlü manikürü",
+          "title": "Selena Gomez’in kış manikürü üçlüsü: dumanlı kırmızı, sütlü pembe ve erimiş gümüş",
+          "shortTitle": "Selena Gomez’in kış manikürü üçlüsü",
+          "summary": "Selena Gomez yeni fotoğraf serisinde kış tırnakları için üç farklı bitiş gösterdi: yarı saydam sütlü pembe, parlak dumanlı kırmızı ve sıvı görünüşlü metalik gümüş.",
+          "date": "29 Kasım 2026",
+          "alt": "Siyah blazer giyen Selena Gomez’in ayna özçekiminde parlak, badem biçimli dumanlı kırmızı manikürünü göstermesi"
+        },
+        "ar": {
+          "tag": "مانيكير المشاهير",
+          "title": "ثلاثية مانيكير سيلينا غوميز الشتوية: أحمر دخاني ووردي حليبي وفضي منصهر",
+          "shortTitle": "ثلاثية مانيكير سيلينا غوميز الشتوية",
+          "summary": "عرضت سيلينا غوميز في سلسلة صور جديدة ثلاث لمسات مختلفة لأظافر الشتاء: وردياً حليبياً شبه شفاف، وأحمر دخانياً لامعاً، وفضياً معدنياً يبدو سائلاً.",
+          "date": "٢٩ نوفمبر ٢٠٢٦",
+          "alt": "سيلينا غوميز بسترة سوداء تعرض مانيكير أحمر دخانياً لامعاً بشكل لوزي في صورة أمام المرآة"
+        }
+      }
+    },
     {
       "id": "victoria-beckham-pre-fall-2027",
       "category": "fashion global-event collection tailoring",
@@ -203,45 +241,7 @@
           "alt": "لقطة قريبة لضفائر سوداء دوّارة موزعة على الجبهة وفرق الشعر"
         }
       }
-    },
-    {
-      "id": "olivia-colman-dark-brunette-premiere-2026",
-      "category": "celebrity hair color global-event",
-      "tag": "رنگ موی سلبریتی",
-      "title": "اولیویا کلمن از نقره‌ای به قهوه‌ای بسیار تیره رسید",
-      "shortTitle": "رنگ تیره تازه اولیویا کلمن",
-      "summary": "اولیویا کلمن (Olivia Colman) در نخستین نمایش لندن «Only Murders in London»، ظاهر نقره‌ای ماه گذشته را با قهوه‌ای بسیار تیره و سرد عوض کرد؛ رنگی که زیر نور، رگه‌های دودی و نقره‌ای آن همچنان دیده می‌شود.",
-      "date": "۴ آذر ۱۴۰۵",
-      "image": "img/beauty-news-olivia-colman-dark-brunette-2026.jpg",
-      "alt": "نمای نزدیک اولیویا کلمن با موی قهوه‌ای بسیار تیره، رگه‌های نقره‌ای و مدل جمع نرم در نخستین نمایش لندن",
-      "locales": {
-        "en": {
-          "tag": "Celebrity hair colour",
-          "title": "Olivia Colman moves from silver to an intensely dark brunette",
-          "shortTitle": "Olivia Colman’s new dark brunette",
-          "summary": "At the London premiere of Only Murders in London, Olivia Colman replaced last month’s silver look with an intensely dark, cool brunette that still reveals smoky and silver threads under the light.",
-          "date": "25 November 2026",
-          "alt": "Close view of Olivia Colman at the London premiere with intensely dark brunette hair, silver threads and a softly pinned updo"
-        },
-        "tr": {
-          "tag": "Ünlü saç rengi",
-          "title": "Olivia Colman gümüşten yoğun koyu kahveye geçti",
-          "shortTitle": "Olivia Colman’ın yeni koyu kahvesi",
-          "summary": "Olivia Colman, Only Murders in London’ın Londra prömiyerinde geçen ayki gümüş görünümünü yoğun, soğuk bir koyu kahveyle değiştirdi; ışıkta dumanlı ve gümüş teller hâlâ seçiliyor.",
-          "date": "25 Kasım 2026",
-          "alt": "Londra prömiyerinde yoğun koyu kahve saçı, gümüş telleri ve yumuşak toplu modeliyle Olivia Colman’ın yakın görünümü"
-        },
-        "ar": {
-          "tag": "لون شعر المشاهير",
-          "title": "أوليفيا كولمان تنتقل من الفضي إلى البني الداكن جداً",
-          "shortTitle": "البني الداكن الجديد لأوليفيا كولمان",
-          "summary": "استبدلت أوليفيا كولمان إطلالتها الفضية الشهر الماضي ببني داكن جداً وبارد في العرض اللندني الأول لمسلسل Only Murders in London، مع بقاء خصلات دخانية وفضية ظاهرة تحت الضوء.",
-          "date": "٢٥ نوفمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لأوليفيا كولمان في العرض اللندني بشعر بني داكن جداً وخصلات فضية وتسريحة مرفوعة بنعومة"
-        }
-      }
     }
   ],
-  "homeStoriesVersion": "2026-11-29a"
+  "homeStoriesVersion": "2026-11-30a"
 }
-
