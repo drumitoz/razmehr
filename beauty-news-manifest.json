@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-01a",
+  "version": "2026-12-02a",
   "files": [
+    "beauty-news-2026-12-02.js",
     "beauty-news-2026-12-01.js",
     "beauty-news-2026-11-30.js",
     "beauty-news-2026-11-29.js",
@@ -70,68 +71,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "pantone-aqua-splash-manicure-2027",
     "awar-odhiang-diana-ross-curls-fashion-awards-2026",
-    "selena-gomez-winter-manicure-trio-2026",
     "victoria-beckham-pre-fall-2027"
   ],
   "latestStoryIds": [
+    "pantone-aqua-splash-manicure-2027",
     "awar-odhiang-diana-ross-curls-fashion-awards-2026",
-    "selena-gomez-winter-manicure-trio-2026",
     "victoria-beckham-pre-fall-2027"
   ],
-  "latestLabel": "منتخب ۱۰ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۱۱ آذر ۱۴۰۵",
   "ticker": [
+    "پنتون (Pantone) آکوا اسپلش 14-4812 را رنگ سال ۲۰۲۷ معرفی کرد؛ آبی‌سبزی تازه برای مانیکورهای کرمی، فرنچ و کت‌آی",
     "آوار اودیانگ (Awar Odhiang) برای شب مدل سال، فرهای حجیم و براق الهام‌گرفته از دایانا راس را جایگزین مدل کوتاه همیشگی‌اش کرد",
-    "سلنا گومز سه پرداخت زمستانی مانیکور را کنار هم گذاشته است: صورتی شیری، قرمز دودی و نقره‌ای مذاب",
     "ویکتوریا بکام پیش‌پاییز ۲۰۲۷ را با خیاطی سبک، پارچه‌های روان و پالت خردلی، زیتونی و دارچینی ساخته است"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۱۰ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۱۰ آذر"
+    "date": "۱۱ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۱۱ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 1 December 2026",
+      "latestLabel": "Editor’s picks · 2 December 2026",
       "ticker": [
+        "Pantone named Aqua Splash 14-4812 its 2027 Color of the Year, opening a fresh direction for cream, French and cat-eye manicures",
         "Awar Odhiang replaced her familiar close crop with glossy, voluminous Diana Ross-inspired curls for her Model of the Year night",
-        "Selena Gomez moves through three winter nail finishes: milky pink, smoky red and molten silver",
         "Victoria Beckham shapes Pre-Fall 2027 through lightweight tailoring, fluid fabrics and mustard, olive and cinnamon tones"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "1 December 2026",
-        "updated": "Updated 1 December"
+        "date": "2 December 2026",
+        "updated": "Updated 2 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 1 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 2 Aralık 2026",
       "ticker": [
+        "Pantone, Aqua Splash 14-4812’yi 2027 Yılın Rengi seçerek krem, Fransız ve kedi gözü manikürlere yeni bir yön açtı",
         "Awar Odhiang, Yılın Modeli gecesinde alışıldık kısa saçının yerine Diana Ross esintili parlak ve hacimli bukleleri seçti",
-        "Selena Gomez kış için üç tırnak bitişini bir araya getiriyor: sütlü pembe, dumanlı kırmızı ve erimiş gümüş",
         "Victoria Beckham Pre-Fall 2027’yi hafif terzilik, akışkan kumaşlar ve hardal, zeytin, tarçın tonlarıyla kurdu"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "1 Aralık 2026",
-        "updated": "Güncelleme: 1 Aralık"
+        "date": "2 Aralık 2026",
+        "updated": "Güncelleme: 2 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ١ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٢ ديسمبر ٢٠٢٦",
       "ticker": [
+        "اختارت بانتون أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير الكريمي والفرنش وعين القطة",
         "استبدلت أوار أوديانغ قصتها القصيرة المألوفة بتجعيدات لامعة وكثيفة مستوحاة من ديانا روس في ليلة فوزها بجائزة عارضة العام",
-        "تجمع سيلينا غوميز ثلاث لمسات شتوية للأظافر: وردياً حليبياً وأحمر دخانياً وفضياً منصهراً",
         "تصوغ فيكتوريا بيكهام ما قبل خريف ٢٠٢٧ بخياطة خفيفة وأقمشة انسيابية ودرجات الخردلي والزيتوني والقرفة"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "١ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ١ ديسمبر"
+        "date": "٢ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٢ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "pantone-aqua-splash-manicure-2027",
+      "category": "nails manicure color-trend pantone",
+      "tag": "رنگ سال و مانیکور",
+      "title": "آکوا اسپلش (Aqua Splash) پنتون؛ رنگ سال ۲۰۲۷ روی ناخن‌ها",
+      "shortTitle": "مانیکورهای آکوا اسپلش ۲۰۲۷",
+      "summary": "پنتون (Pantone) آبی‌سبز روشن «آکوا اسپلش 14-4812» را رنگ سال ۲۰۲۷ معرفی کرد؛ رنگی که از لاک کرمی یکدست تا فرنچ، درخشش و افکت کت‌آی، مسیر تازه‌ای برای مانیکور می‌سازد.",
+      "date": "۱۰ آذر ۱۴۰۵",
+      "image": "img/beauty-news-pantone-aqua-splash-nails-2027.jpg",
+      "alt": "نمای نزدیک سه ناخن مربعی با لاک آبی‌سبز آکوا اسپلش براق روی پوست تیره",
+      "locales": {
+        "en": {
+          "tag": "Color of the Year and nails",
+          "title": "Pantone Aqua Splash: the 2027 Color of the Year reaches manicures",
+          "shortTitle": "Aqua Splash manicures for 2027",
+          "summary": "Pantone has named the bright blue-green Aqua Splash 14-4812 its 2027 Color of the Year, opening a new manicure direction across solid creams, French tips, shimmer and cat-eye finishes.",
+          "date": "1 December 2026",
+          "alt": "Close-up of three square nails painted in glossy Aqua Splash blue-green polish on dark skin"
+        },
+        "tr": {
+          "tag": "Yılın rengi ve manikür",
+          "title": "Pantone Aqua Splash: 2027’nin rengi maniküre taşınıyor",
+          "shortTitle": "2027 için Aqua Splash manikürleri",
+          "summary": "Pantone, parlak mavi-yeşil Aqua Splash 14-4812’yi 2027 Yılın Rengi seçti; bu ton düz krem ojeden Fransız uçlara, ışıltıdan kedi gözü bitişine uzanan yeni bir manikür yönü açıyor.",
+          "date": "1 Aralık 2026",
+          "alt": "Koyu ten üzerinde parlak Aqua Splash mavi-yeşil ojeli üç kare tırnağın yakın görünümü"
+        },
+        "ar": {
+          "tag": "لون العام والمانيكير",
+          "title": "أكوا سبلاش من بانتون: لون ٢٠٢٧ يصل إلى المانيكير",
+          "shortTitle": "مانيكير أكوا سبلاش لعام ٢٠٢٧",
+          "summary": "اختارت بانتون الدرجة الزرقاء الخضراء المشرقة أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير من الطلاء الكريمي والفرنش إلى اللمعان وتأثير عين القطة.",
+          "date": "١ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لثلاثة أظافر مربعة بطلاء أزرق أخضر لامع بدرجة أكوا سبلاش على بشرة داكنة"
+        }
+      }
+    },
     {
       "id": "awar-odhiang-diana-ross-curls-fashion-awards-2026",
       "category": "celebrity-beauty hair curls global-event fashion-awards",
@@ -166,43 +204,6 @@
           "summary": "استبدلت أوار أوديانغ في ليلة حصولها على جائزة عارضة العام قصتها القصيرة المألوفة بتجعيدات لامعة وكثيفة مستوحاة من ديانا روس، فجعلت الشعر العنصر الحاسم في الإطلالة.",
           "date": "٣٠ نوفمبر ٢٠٢٦",
           "alt": "صورة أبيض وأسود لأوار أوديانغ بتجعيدات سوداء لامعة وكثيفة قبيل حفل Fashion Awards 2026"
-        }
-      }
-    },
-    {
-      "id": "selena-gomez-winter-manicure-trio-2026",
-      "category": "celebrity-beauty nails manicure seasonal-trend",
-      "tag": "مانیکور سلبریتی",
-      "title": "سه مانیکور سلنا گومز (Selena Gomez)؛ از قرمز دودی تا نقره‌ای مذاب",
-      "shortTitle": "سه مانیکور زمستانی سلنا گومز",
-      "summary": "سلنا گومز (Selena Gomez) در یک مجموعه عکس تازه، سه پرداخت متفاوت برای ناخن‌های زمستانی نشان داد: صورتی شیری و شفاف، قرمز دودی و براق، و نقره‌ای فلزی با ظاهر مذاب.",
-      "date": "۸ آذر ۱۴۰۵",
-      "image": "img/beauty-news-selena-gomez-holiday-manicures-2026.jpg",
-      "alt": "سلنا گومز با کت مشکی و مانیکور قرمز دودی براق و فرم بادامی در عکس آینه‌ای",
-      "locales": {
-        "en": {
-          "tag": "Celebrity manicure",
-          "title": "Selena Gomez’s winter manicure trio: smoky red, milky pink and molten silver",
-          "shortTitle": "Selena Gomez’s winter manicure trio",
-          "summary": "In a new photo carousel, Selena Gomez showed three distinct winter nail finishes: translucent milky pink, glossy smoky red and a liquid-looking metallic silver.",
-          "date": "29 November 2026",
-          "alt": "Selena Gomez in a black blazer showing a glossy almond-shaped smoky red manicure in a mirror selfie"
-        },
-        "tr": {
-          "tag": "Ünlü manikürü",
-          "title": "Selena Gomez’in kış manikürü üçlüsü: dumanlı kırmızı, sütlü pembe ve erimiş gümüş",
-          "shortTitle": "Selena Gomez’in kış manikürü üçlüsü",
-          "summary": "Selena Gomez yeni fotoğraf serisinde kış tırnakları için üç farklı bitiş gösterdi: yarı saydam sütlü pembe, parlak dumanlı kırmızı ve sıvı görünüşlü metalik gümüş.",
-          "date": "29 Kasım 2026",
-          "alt": "Siyah blazer giyen Selena Gomez’in ayna özçekiminde parlak, badem biçimli dumanlı kırmızı manikürünü göstermesi"
-        },
-        "ar": {
-          "tag": "مانيكير المشاهير",
-          "title": "ثلاثية مانيكير سيلينا غوميز الشتوية: أحمر دخاني ووردي حليبي وفضي منصهر",
-          "shortTitle": "ثلاثية مانيكير سيلينا غوميز الشتوية",
-          "summary": "عرضت سيلينا غوميز في سلسلة صور جديدة ثلاث لمسات مختلفة لأظافر الشتاء: وردياً حليبياً شبه شفاف، وأحمر دخانياً لامعاً، وفضياً معدنياً يبدو سائلاً.",
-          "date": "٢٩ نوفمبر ٢٠٢٦",
-          "alt": "سيلينا غوميز بسترة سوداء تعرض مانيكير أحمر دخانياً لامعاً بشكل لوزي في صورة أمام المرآة"
         }
       }
     },
@@ -244,5 +245,5 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-01a"
+  "homeStoriesVersion": "2026-12-02a"
 }
