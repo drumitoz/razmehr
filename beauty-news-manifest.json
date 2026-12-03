@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02a",
+  "version": "2026-12-03a",
   "files": [
+    "beauty-news-2026-12-03.js",
     "beauty-news-2026-12-02.js",
     "beauty-news-2026-12-01.js",
     "beauty-news-2026-11-30.js",
@@ -71,68 +72,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "chanel-feathered-wigs-metiers-art-2027",
     "pantone-aqua-splash-manicure-2027",
-    "awar-odhiang-diana-ross-curls-fashion-awards-2026",
     "victoria-beckham-pre-fall-2027"
   ],
   "latestStoryIds": [
+    "chanel-feathered-wigs-metiers-art-2027",
     "pantone-aqua-splash-manicure-2027",
-    "awar-odhiang-diana-ross-curls-fashion-awards-2026",
     "victoria-beckham-pre-fall-2027"
   ],
-  "latestLabel": "منتخب ۱۱ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۱۲ آذر ۱۴۰۵",
   "ticker": [
+    "شنل (Chanel) در نمایش Métiers d’Art 2027 رم، مو را با کلاه‌گیس‌های پَرمانند، شینیون‌های حجیم و فرم‌های گرافیکی به بخشی از بافت مجموعه بدل کرد",
     "پنتون (Pantone) آکوا اسپلش 14-4812 را رنگ سال ۲۰۲۷ معرفی کرد؛ آبی‌سبزی تازه برای مانیکورهای کرمی، فرنچ و کت‌آی",
-    "آوار اودیانگ (Awar Odhiang) برای شب مدل سال، فرهای حجیم و براق الهام‌گرفته از دایانا راس را جایگزین مدل کوتاه همیشگی‌اش کرد",
     "ویکتوریا بکام پیش‌پاییز ۲۰۲۷ را با خیاطی سبک، پارچه‌های روان و پالت خردلی، زیتونی و دارچینی ساخته است"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۱۱ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۱۱ آذر"
+    "date": "۱۲ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۱۲ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 2 December 2026",
+      "latestLabel": "Editor’s picks · 3 December 2026",
       "ticker": [
+        "At Chanel’s Métiers d’Art 2027 show in Rome, feather-like wigs, towering updos and graphic shapes turned hair into part of the collection’s texture",
         "Pantone named Aqua Splash 14-4812 its 2027 Color of the Year, opening a fresh direction for cream, French and cat-eye manicures",
-        "Awar Odhiang replaced her familiar close crop with glossy, voluminous Diana Ross-inspired curls for her Model of the Year night",
         "Victoria Beckham shapes Pre-Fall 2027 through lightweight tailoring, fluid fabrics and mustard, olive and cinnamon tones"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "2 December 2026",
-        "updated": "Updated 2 December"
+        "date": "3 December 2026",
+        "updated": "Updated 3 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 2 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 3 Aralık 2026",
       "ticker": [
+        "Chanel’in Roma’daki Métiers d’Art 2027 defilesinde tüyü andıran peruklar, yüksek topuzlar ve grafik biçimler saçı koleksiyon dokusunun parçasına dönüştürdü",
         "Pantone, Aqua Splash 14-4812’yi 2027 Yılın Rengi seçerek krem, Fransız ve kedi gözü manikürlere yeni bir yön açtı",
-        "Awar Odhiang, Yılın Modeli gecesinde alışıldık kısa saçının yerine Diana Ross esintili parlak ve hacimli bukleleri seçti",
         "Victoria Beckham Pre-Fall 2027’yi hafif terzilik, akışkan kumaşlar ve hardal, zeytin, tarçın tonlarıyla kurdu"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "2 Aralık 2026",
-        "updated": "Güncelleme: 2 Aralık"
+        "date": "3 Aralık 2026",
+        "updated": "Güncelleme: 3 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٢ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٣ ديسمبر ٢٠٢٦",
       "ticker": [
+        "حوّل عرض شانيل Métiers d’Art 2027 في روما الشعر إلى جزء من نسيج المجموعة عبر قطع مستعارة شبيهة بالريش وتسريحات عالية وأشكال رسومية",
         "اختارت بانتون أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير الكريمي والفرنش وعين القطة",
-        "استبدلت أوار أوديانغ قصتها القصيرة المألوفة بتجعيدات لامعة وكثيفة مستوحاة من ديانا روس في ليلة فوزها بجائزة عارضة العام",
         "تصوغ فيكتوريا بيكهام ما قبل خريف ٢٠٢٧ بخياطة خفيفة وأقمشة انسيابية ودرجات الخردلي والزيتوني والقرفة"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٢ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ٢ ديسمبر"
+        "date": "٣ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٣ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "chanel-feathered-wigs-metiers-art-2027",
+      "category": "hair runway chanel metiers-art",
+      "tag": "مو و زیبایی صحنه",
+      "title": "کلاه‌گیس‌های پَرمانند شنل (Chanel)؛ مو به بافت اصلی نمایش رم بدل شد",
+      "shortTitle": "کلاه‌گیس‌های پَرمانند شنل در رم",
+      "summary": "شنل (Chanel) در نمایش Métiers d’Art 2027 رم، مو را هم‌ردیف بافت و تزیین لباس قرار داد؛ از کلاه‌گیس‌های پَرمانند تا شینیون‌های حجیم و فرم‌های تیز و کوتاه.",
+      "date": "۱۱ آذر ۱۴۰۵",
+      "image": "img/beauty-news-chanel-feathered-wigs-metiers-art-2027.jpg",
+      "alt": "مدل نمایش شنل با کلاه‌گیس لایه‌لایه قرمز تیره، عینک مشکی و کت پوشیده مشکی روی صحنه رم",
+      "locales": {
+        "en": {
+          "tag": "Runway hair and beauty",
+          "title": "Chanel’s feather-like wigs turn hair into texture in Rome",
+          "shortTitle": "Chanel’s feather-like wigs in Rome",
+          "summary": "At Chanel’s Métiers d’Art 2027 show in Rome, hair was treated like part of the collection’s surface and ornament, from feather-like wigs to towering updos and sharp crops.",
+          "date": "2 December 2026",
+          "alt": "Chanel runway model wearing a layered deep-red wig, black sunglasses and a covered black jacket in Rome"
+        },
+        "tr": {
+          "tag": "Podyum saçı ve güzellik",
+          "title": "Chanel’in tüyü andıran perukları Roma’da saçı dokuya dönüştürdü",
+          "shortTitle": "Chanel’in Roma’daki tüyü andıran perukları",
+          "summary": "Chanel Métiers d’Art 2027 Roma defilesinde saç, tüyü andıran peruklardan yükselen topuzlara ve keskin kısa modellere kadar koleksiyonun yüzeyi ve süslemesi gibi ele alındı.",
+          "date": "2 Aralık 2026",
+          "alt": "Roma’daki Chanel defilesinde katlı koyu kırmızı peruk, siyah güneş gözlüğü ve kapalı siyah ceket giyen model"
+        },
+        "ar": {
+          "tag": "شعر وجمال العروض",
+          "title": "شعر مستعار شبيه بالريش من شانيل يحوّل الشعر إلى نسيج في روما",
+          "shortTitle": "شعر شانيل المستعار الشبيه بالريش في روما",
+          "summary": "عامل عرض شانيل Métiers d’Art 2027 في روما الشعر كجزء من سطح المجموعة وزخرفتها، من الشعر المستعار الشبيه بالريش إلى التسريحات العالية والقصات القصيرة الحادة.",
+          "date": "٢ ديسمبر ٢٠٢٦",
+          "alt": "عارضة في عرض شانيل بروما ترتدي شعراً مستعاراً أحمر داكناً متعدد الطبقات ونظارة سوداء وسترة سوداء محتشمة"
+        }
+      }
+    },
     {
       "id": "pantone-aqua-splash-manicure-2027",
       "category": "nails manicure color-trend pantone",
@@ -167,43 +205,6 @@
           "summary": "اختارت بانتون الدرجة الزرقاء الخضراء المشرقة أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير من الطلاء الكريمي والفرنش إلى اللمعان وتأثير عين القطة.",
           "date": "١ ديسمبر ٢٠٢٦",
           "alt": "لقطة قريبة لثلاثة أظافر مربعة بطلاء أزرق أخضر لامع بدرجة أكوا سبلاش على بشرة داكنة"
-        }
-      }
-    },
-    {
-      "id": "awar-odhiang-diana-ross-curls-fashion-awards-2026",
-      "category": "celebrity-beauty hair curls global-event fashion-awards",
-      "tag": "مو و رویداد جهانی",
-      "title": "فرهای حجیم آوار اودیانگ (Awar Odhiang)؛ ادای دین به دایانا راس",
-      "shortTitle": "فرهای دایانا راس‌گونه آوار اودیانگ",
-      "summary": "آوار اودیانگ (Awar Odhiang) برای شب دریافت جایزه مدل سال، فرهای حجیم و براق الهام‌گرفته از دایانا راس را جایگزین مدل کوتاه همیشگی خود کرد؛ تغییری که حجم مو را به محور کامل استایل تبدیل کرد.",
-      "date": "۹ آذر ۱۴۰۵",
-      "image": "img/beauty-news-awar-odhiang-curls-fashion-awards-2026.jpg",
-      "alt": "پرتره سیاه‌وسفید آوار اودیانگ با فرهای مشکی حجیم و براق در آستانه مراسم Fashion Awards 2026",
-      "locales": {
-        "en": {
-          "tag": "Hair and global event",
-          "title": "Awar Odhiang’s voluminous curls pay tribute to Diana Ross",
-          "shortTitle": "Awar Odhiang’s Diana Ross-inspired curls",
-          "summary": "For the night she received Model of the Year, Awar Odhiang replaced her familiar close-cropped style with glossy, voluminous curls inspired by Diana Ross, making hair the defining element of the look.",
-          "date": "30 November 2026",
-          "alt": "Black-and-white portrait of Awar Odhiang with glossy, voluminous black curls ahead of the Fashion Awards 2026"
-        },
-        "tr": {
-          "tag": "Saç ve küresel etkinlik",
-          "title": "Awar Odhiang’ın hacimli bukleleri Diana Ross’a saygı duruşunda bulunuyor",
-          "shortTitle": "Awar Odhiang’ın Diana Ross esintili bukleleri",
-          "summary": "Awar Odhiang, Yılın Modeli ödülünü aldığı gece alışıldık kısa saçının yerine Diana Ross’tan ilham alan parlak ve hacimli bukleleri seçerek saçı görünümün belirleyici unsuru yaptı.",
-          "date": "30 Kasım 2026",
-          "alt": "Fashion Awards 2026 öncesinde parlak ve hacimli siyah bukleleriyle Awar Odhiang’ın siyah-beyaz portresi"
-        },
-        "ar": {
-          "tag": "الشعر وحدث عالمي",
-          "title": "تجعيدات أوار أوديانغ الكثيفة تحيي أسلوب ديانا روس",
-          "shortTitle": "تجعيدات أوار أوديانغ المستوحاة من ديانا روس",
-          "summary": "استبدلت أوار أوديانغ في ليلة حصولها على جائزة عارضة العام قصتها القصيرة المألوفة بتجعيدات لامعة وكثيفة مستوحاة من ديانا روس، فجعلت الشعر العنصر الحاسم في الإطلالة.",
-          "date": "٣٠ نوفمبر ٢٠٢٦",
-          "alt": "صورة أبيض وأسود لأوار أوديانغ بتجعيدات سوداء لامعة وكثيفة قبيل حفل Fashion Awards 2026"
         }
       }
     },
@@ -245,5 +246,5 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-02a"
+  "homeStoriesVersion": "2026-12-03a"
 }
