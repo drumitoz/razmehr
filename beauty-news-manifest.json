@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-03a",
+  "version": "2026-12-04a",
   "files": [
+    "beauty-news-2026-12-04.js",
     "beauty-news-2026-12-03.js",
     "beauty-news-2026-12-02.js",
     "beauty-news-2026-12-01.js",
@@ -72,102 +73,102 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
-    "chanel-feathered-wigs-metiers-art-2027",
+    "zendaya-pixie-mullet-dune-three-premiere-2026",
     "pantone-aqua-splash-manicure-2027",
-    "victoria-beckham-pre-fall-2027"
+    "chanel-feathered-wigs-metiers-art-2027"
   ],
   "latestStoryIds": [
-    "chanel-feathered-wigs-metiers-art-2027",
+    "zendaya-pixie-mullet-dune-three-premiere-2026",
     "pantone-aqua-splash-manicure-2027",
-    "victoria-beckham-pre-fall-2027"
+    "chanel-feathered-wigs-metiers-art-2027"
   ],
-  "latestLabel": "منتخب ۱۲ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۱۳ آذر ۱۴۰۵",
   "ticker": [
-    "شنل (Chanel) در نمایش Métiers d’Art 2027 رم، مو را با کلاه‌گیس‌های پَرمانند، شینیون‌های حجیم و فرم‌های گرافیکی به بخشی از بافت مجموعه بدل کرد",
+    "زندایا (Zendaya) در نخستین نمایش جهانی «تل‌ماسه: قسمت سوم» با پیکسی–مالتی پرحجم، سبک و عمداً نامرتب ظاهر شد",
     "پنتون (Pantone) آکوا اسپلش 14-4812 را رنگ سال ۲۰۲۷ معرفی کرد؛ آبی‌سبزی تازه برای مانیکورهای کرمی، فرنچ و کت‌آی",
-    "ویکتوریا بکام پیش‌پاییز ۲۰۲۷ را با خیاطی سبک، پارچه‌های روان و پالت خردلی، زیتونی و دارچینی ساخته است"
+    "شنل (Chanel) در نمایش Métiers d’Art 2027 رم، مو را با کلاه‌گیس‌های پَرمانند، شینیون‌های حجیم و فرم‌های گرافیکی به بخشی از بافت مجموعه بدل کرد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۱۲ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۱۲ آذر"
+    "date": "۱۳ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۱۳ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 3 December 2026",
+      "latestLabel": "Editor’s picks · 4 December 2026",
       "ticker": [
-        "At Chanel’s Métiers d’Art 2027 show in Rome, feather-like wigs, towering updos and graphic shapes turned hair into part of the collection’s texture",
+        "Zendaya debuted a lifted, light and deliberately undone pixie-mullet at the Dune: Part Three world premiere",
         "Pantone named Aqua Splash 14-4812 its 2027 Color of the Year, opening a fresh direction for cream, French and cat-eye manicures",
-        "Victoria Beckham shapes Pre-Fall 2027 through lightweight tailoring, fluid fabrics and mustard, olive and cinnamon tones"
+        "At Chanel’s Métiers d’Art 2027 show in Rome, feather-like wigs, towering updos and graphic shapes turned hair into part of the collection’s texture"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "3 December 2026",
-        "updated": "Updated 3 December"
+        "date": "4 December 2026",
+        "updated": "Updated 4 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 3 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 4 Aralık 2026",
       "ticker": [
-        "Chanel’in Roma’daki Métiers d’Art 2027 defilesinde tüyü andıran peruklar, yüksek topuzlar ve grafik biçimler saçı koleksiyon dokusunun parçasına dönüştürdü",
+        "Zendaya, Dune: Part Three dünya prömiyerinde yükseltilmiş, hafif ve bilerek dağınık bir pixie-mullet sergiledi",
         "Pantone, Aqua Splash 14-4812’yi 2027 Yılın Rengi seçerek krem, Fransız ve kedi gözü manikürlere yeni bir yön açtı",
-        "Victoria Beckham Pre-Fall 2027’yi hafif terzilik, akışkan kumaşlar ve hardal, zeytin, tarçın tonlarıyla kurdu"
+        "Chanel’in Roma’daki Métiers d’Art 2027 defilesinde tüyü andıran peruklar, yüksek topuzlar ve grafik biçimler saçı koleksiyon dokusunun parçasına dönüştürdü"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "3 Aralık 2026",
-        "updated": "Güncelleme: 3 Aralık"
+        "date": "4 Aralık 2026",
+        "updated": "Güncelleme: 4 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٣ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٤ ديسمبر ٢٠٢٦",
       "ticker": [
-        "حوّل عرض شانيل Métiers d’Art 2027 في روما الشعر إلى جزء من نسيج المجموعة عبر قطع مستعارة شبيهة بالريش وتسريحات عالية وأشكال رسومية",
+        "ظهرت زندايا في العرض العالمي الأول لفيلم Dune: Part Three بقصة بيكسي–مالت مرتفعة وخفيفة وحرة الملمس عمداً",
         "اختارت بانتون أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير الكريمي والفرنش وعين القطة",
-        "تصوغ فيكتوريا بيكهام ما قبل خريف ٢٠٢٧ بخياطة خفيفة وأقمشة انسيابية ودرجات الخردلي والزيتوني والقرفة"
+        "حوّل عرض شانيل Métiers d’Art 2027 في روما الشعر إلى جزء من نسيج المجموعة عبر قطع مستعارة شبيهة بالريش وتسريحات عالية وأشكال رسومية"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٣ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ٣ ديسمبر"
+        "date": "٤ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٤ ديسمبر"
       }
     }
   },
   "homeStories": [
     {
-      "id": "chanel-feathered-wigs-metiers-art-2027",
-      "category": "hair runway chanel metiers-art",
-      "tag": "مو و زیبایی صحنه",
-      "title": "کلاه‌گیس‌های پَرمانند شنل (Chanel)؛ مو به بافت اصلی نمایش رم بدل شد",
-      "shortTitle": "کلاه‌گیس‌های پَرمانند شنل در رم",
-      "summary": "شنل (Chanel) در نمایش Métiers d’Art 2027 رم، مو را هم‌ردیف بافت و تزیین لباس قرار داد؛ از کلاه‌گیس‌های پَرمانند تا شینیون‌های حجیم و فرم‌های تیز و کوتاه.",
+      "id": "zendaya-pixie-mullet-dune-three-premiere-2026",
+      "category": "celebrity-beauty hair haircut global-event premiere",
+      "tag": "موی سلبریتی و فرش قرمز",
+      "title": "پیکسی–مالت (pixie-mullet) زندایا (Zendaya)؛ کوتاهی نامرتب روی فرش قرمز",
+      "shortTitle": "پیکسی–مالت تازه زندایا",
+      "summary": "زندایا (Zendaya) در نخستین نمایش جهانی «تل‌ماسه: قسمت سوم» (Dune: Part Three) با ترکیب پیکسی و مالت ظاهر شد؛ کوتاهی‌ای با تاج پرحجم، کناره‌های جمع‌وجور و رشته‌های بلندتر در پشت گردن.",
       "date": "۱۱ آذر ۱۴۰۵",
-      "image": "img/beauty-news-chanel-feathered-wigs-metiers-art-2027.jpg",
-      "alt": "مدل نمایش شنل با کلاه‌گیس لایه‌لایه قرمز تیره، عینک مشکی و کت پوشیده مشکی روی صحنه رم",
+      "image": "img/beauty-news-zendaya-pixie-mullet-dune-three-2026.jpg",
+      "alt": "نمای نزدیک مو و صورت زندایا با کوتاهی پیکسی–مالت مشکی، بافت نامرتب روی تاج و رشته‌های بلندتر کنار گوش",
       "locales": {
         "en": {
-          "tag": "Runway hair and beauty",
-          "title": "Chanel’s feather-like wigs turn hair into texture in Rome",
-          "shortTitle": "Chanel’s feather-like wigs in Rome",
-          "summary": "At Chanel’s Métiers d’Art 2027 show in Rome, hair was treated like part of the collection’s surface and ornament, from feather-like wigs to towering updos and sharp crops.",
+          "tag": "Celebrity hair and red carpet",
+          "title": "Zendaya’s pixie-mullet brings undone texture to the red carpet",
+          "shortTitle": "Zendaya’s new pixie-mullet",
+          "summary": "Zendaya arrived at the Dune: Part Three world premiere with a pixie-mullet hybrid defined by a lifted crown, close sides and longer, wispy pieces at the nape.",
           "date": "2 December 2026",
-          "alt": "Chanel runway model wearing a layered deep-red wig, black sunglasses and a covered black jacket in Rome"
+          "alt": "Close view of Zendaya’s black pixie-mullet with undone crown texture and longer pieces beside the ears"
         },
         "tr": {
-          "tag": "Podyum saçı ve güzellik",
-          "title": "Chanel’in tüyü andıran perukları Roma’da saçı dokuya dönüştürdü",
-          "shortTitle": "Chanel’in Roma’daki tüyü andıran perukları",
-          "summary": "Chanel Métiers d’Art 2027 Roma defilesinde saç, tüyü andıran peruklardan yükselen topuzlara ve keskin kısa modellere kadar koleksiyonun yüzeyi ve süslemesi gibi ele alındı.",
+          "tag": "Ünlü saçı ve kırmızı halı",
+          "title": "Zendaya’nın pixie-mullet’ı kırmızı halıya dağınık doku taşıdı",
+          "shortTitle": "Zendaya’nın yeni pixie-mullet’ı",
+          "summary": "Zendaya, Dune: Part Three dünya prömiyerine yükseltilmiş tepe, kısa yanlar ve ensede uzayan ince tutamlarla tanımlanan pixie-mullet meleziyle katıldı.",
           "date": "2 Aralık 2026",
-          "alt": "Roma’daki Chanel defilesinde katlı koyu kırmızı peruk, siyah güneş gözlüğü ve kapalı siyah ceket giyen model"
+          "alt": "Zendaya’nın dağınık tepe dokulu ve kulak yanında daha uzun tutamlı siyah pixie-mullet saçının yakın görünümü"
         },
         "ar": {
-          "tag": "شعر وجمال العروض",
-          "title": "شعر مستعار شبيه بالريش من شانيل يحوّل الشعر إلى نسيج في روما",
-          "shortTitle": "شعر شانيل المستعار الشبيه بالريش في روما",
-          "summary": "عامل عرض شانيل Métiers d’Art 2027 في روما الشعر كجزء من سطح المجموعة وزخرفتها، من الشعر المستعار الشبيه بالريش إلى التسريحات العالية والقصات القصيرة الحادة.",
+          "tag": "شعر النجمات والسجادة الحمراء",
+          "title": "قصة زندايا الممزوجة بين البيكسي والمالت تنقل الملمس الحر إلى السجادة الحمراء",
+          "shortTitle": "قصة البيكسي–مالت الجديدة لزندايا",
+          "summary": "ظهرت زندايا في العرض العالمي الأول لفيلم Dune: Part Three بقصة تمزج البيكسي والمالت، مع حجم أعلى الرأس وجانبين قصيرين وخصل أطول وخفيفة عند مؤخرة الرقبة.",
           "date": "٢ ديسمبر ٢٠٢٦",
-          "alt": "عارضة في عرض شانيل بروما ترتدي شعراً مستعاراً أحمر داكناً متعدد الطبقات ونظارة سوداء وسترة سوداء محتشمة"
+          "alt": "لقطة قريبة لقصة زندايا السوداء الممزوجة بين البيكسي والمالت مع نسيج حر أعلى الرأس وخصل أطول بجانب الأذنين"
         }
       }
     },
@@ -209,42 +210,42 @@
       }
     },
     {
-      "id": "victoria-beckham-pre-fall-2027",
-      "category": "fashion global-event collection tailoring",
-      "tag": "مجموعه جهانی مد",
-      "title": "پیش‌پاییز ۲۰۲۷ ویکتوریا بکام؛ ظرافت کاربردی با رنگ‌های خاکی",
-      "shortTitle": "پیش‌پاییز ۲۰۲۷ ویکتوریا بکام",
-      "summary": "ویکتوریا بکام (Victoria Beckham) مجموعه پیش‌پاییز ۲۰۲۷ را با خیاطی سبک، پارچه‌های روان و پالت خردلی، زیتونی و دارچینی معرفی کرد؛ مجموعه‌ای که لباس روزمره شهری را به‌جای نمایش پرهیاهو در مرکز می‌گذارد.",
-      "date": "۶ آذر ۱۴۰۵",
-      "image": "img/beauty-news-victoria-beckham-pre-fall-2027.jpg",
-      "alt": "نمای نزدیک مدل ویکتوریا بکام با کت خردلی روی تاپ آبی و کیف قهوه‌ای در مجموعه پیش‌پاییز ۲۰۲۷",
+      "id": "chanel-feathered-wigs-metiers-art-2027",
+      "category": "hair runway chanel metiers-art",
+      "tag": "مو و زیبایی صحنه",
+      "title": "کلاه‌گیس‌های پَرمانند شنل (Chanel)؛ مو به بافت اصلی نمایش رم بدل شد",
+      "shortTitle": "کلاه‌گیس‌های پَرمانند شنل در رم",
+      "summary": "شنل (Chanel) در نمایش Métiers d’Art 2027 رم، مو را هم‌ردیف بافت و تزیین لباس قرار داد؛ از کلاه‌گیس‌های پَرمانند تا شینیون‌های حجیم و فرم‌های تیز و کوتاه.",
+      "date": "۱۱ آذر ۱۴۰۵",
+      "image": "img/beauty-news-chanel-feathered-wigs-metiers-art-2027.jpg",
+      "alt": "مدل نمایش شنل با کلاه‌گیس لایه‌لایه قرمز تیره، عینک مشکی و کت پوشیده مشکی روی صحنه رم",
       "locales": {
         "en": {
-          "tag": "Global fashion collection",
-          "title": "Victoria Beckham Pre-Fall 2027: practical elegance in earthy tones",
-          "shortTitle": "Victoria Beckham Pre-Fall 2027",
-          "summary": "Victoria Beckham presented Pre-Fall 2027 through lightweight tailoring, fluid fabrics and a mustard, olive and cinnamon palette, centring polished city clothes rather than runway spectacle.",
-          "date": "27 November 2026",
-          "alt": "Close view of a Victoria Beckham model in a mustard coat over a blue top with a brown bag in the Pre-Fall 2027 collection"
+          "tag": "Runway hair and beauty",
+          "title": "Chanel’s feather-like wigs turn hair into texture in Rome",
+          "shortTitle": "Chanel’s feather-like wigs in Rome",
+          "summary": "At Chanel’s Métiers d’Art 2027 show in Rome, hair was treated like part of the collection’s surface and ornament, from feather-like wigs to towering updos and sharp crops.",
+          "date": "2 December 2026",
+          "alt": "Chanel runway model wearing a layered deep-red wig, black sunglasses and a covered black jacket in Rome"
         },
         "tr": {
-          "tag": "Küresel moda koleksiyonu",
-          "title": "Victoria Beckham Pre-Fall 2027: toprak tonlarında gündelik zarafet",
-          "shortTitle": "Victoria Beckham Pre-Fall 2027",
-          "summary": "Victoria Beckham, Pre-Fall 2027 koleksiyonunda hafif terziliği, akışkan kumaşları ve hardal, zeytin ile tarçın tonlarını bir araya getirerek gösterişten çok rafine şehir giyimine odaklandı.",
-          "date": "27 Kasım 2026",
-          "alt": "Pre-Fall 2027 koleksiyonunda mavi üst üzerine hardal renkli palto ve kahverengi çanta taşıyan Victoria Beckham modelinin yakın görünümü"
+          "tag": "Podyum saçı ve güzellik",
+          "title": "Chanel’in tüyü andıran perukları Roma’da saçı dokuya dönüştürdü",
+          "shortTitle": "Chanel’in Roma’daki tüyü andıran perukları",
+          "summary": "Chanel Métiers d’Art 2027 Roma defilesinde saç, tüyü andıran peruklardan yükselen topuzlara ve keskin kısa modellere kadar koleksiyonun yüzeyi ve süslemesi gibi ele alındı.",
+          "date": "2 Aralık 2026",
+          "alt": "Roma’daki Chanel defilesinde katlı koyu kırmızı peruk, siyah güneş gözlüğü ve kapalı siyah ceket giyen model"
         },
         "ar": {
-          "tag": "مجموعة أزياء عالمية",
-          "title": "فيكتوريا بيكهام لما قبل خريف ٢٠٢٧: أناقة عملية بألوان ترابية",
-          "shortTitle": "فيكتوريا بيكهام لما قبل خريف ٢٠٢٧",
-          "summary": "قدمت فيكتوريا بيكهام مجموعة ما قبل خريف ٢٠٢٧ بخياطة خفيفة وأقمشة انسيابية ولوحة من الخردلي والزيتوني والقرفة، واضعة ملابس المدينة المصقولة قبل استعراض المنصة الصاخب.",
-          "date": "٢٧ نوفمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لعارضة فيكتوريا بيكهام بمعطف خردلي فوق بلوزة زرقاء مع حقيبة بنية ضمن مجموعة ما قبل خريف ٢٠٢٧"
+          "tag": "شعر وجمال العروض",
+          "title": "شعر مستعار شبيه بالريش من شانيل يحوّل الشعر إلى نسيج في روما",
+          "shortTitle": "شعر شانيل المستعار الشبيه بالريش في روما",
+          "summary": "عامل عرض شانيل Métiers d’Art 2027 في روما الشعر كجزء من سطح المجموعة وزخرفتها، من الشعر المستعار الشبيه بالريش إلى التسريحات العالية والقصات القصيرة الحادة.",
+          "date": "٢ ديسمبر ٢٠٢٦",
+          "alt": "عارضة في عرض شانيل بروما ترتدي شعراً مستعاراً أحمر داكناً متعدد الطبقات ونظارة سوداء وسترة سوداء محتشمة"
         }
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-03a"
+  "homeStoriesVersion": "2026-12-04a"
 }
