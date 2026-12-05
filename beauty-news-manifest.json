@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-04a",
+  "version": "2026-12-05a",
   "files": [
+    "beauty-news-2026-12-05.js",
     "beauty-news-2026-12-04.js",
     "beauty-news-2026-12-03.js",
     "beauty-news-2026-12-02.js",
@@ -73,68 +74,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "dior-dublin-irish-craft-fall-2027",
     "zendaya-pixie-mullet-dune-three-premiere-2026",
-    "pantone-aqua-splash-manicure-2027",
-    "chanel-feathered-wigs-metiers-art-2027"
+    "pantone-aqua-splash-manicure-2027"
   ],
   "latestStoryIds": [
+    "dior-dublin-irish-craft-fall-2027",
     "zendaya-pixie-mullet-dune-three-premiere-2026",
-    "pantone-aqua-splash-manicure-2027",
-    "chanel-feathered-wigs-metiers-art-2027"
+    "pantone-aqua-splash-manicure-2027"
   ],
-  "latestLabel": "منتخب ۱۳ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۱۴ آذر ۱۴۰۵",
   "ticker": [
+    "دیور (Dior) نخستین شوی خود در ایرلند را با تویید دانگال، توری ایرلندی و بازخوانی فرم کت–پیراهن برای پاییز ۲۰۲۷ برگزار کرد",
     "زندایا (Zendaya) در نخستین نمایش جهانی «تل‌ماسه: قسمت سوم» با پیکسی–مالتی پرحجم، سبک و عمداً نامرتب ظاهر شد",
-    "پنتون (Pantone) آکوا اسپلش 14-4812 را رنگ سال ۲۰۲۷ معرفی کرد؛ آبی‌سبزی تازه برای مانیکورهای کرمی، فرنچ و کت‌آی",
-    "شنل (Chanel) در نمایش Métiers d’Art 2027 رم، مو را با کلاه‌گیس‌های پَرمانند، شینیون‌های حجیم و فرم‌های گرافیکی به بخشی از بافت مجموعه بدل کرد"
+    "پنتون (Pantone) آکوا اسپلش 14-4812 را رنگ سال ۲۰۲۷ معرفی کرد؛ آبی‌سبزی تازه برای مانیکورهای کرمی، فرنچ و کت‌آی"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۱۳ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۱۳ آذر"
+    "date": "۱۴ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۱۴ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 4 December 2026",
+      "latestLabel": "Editor’s picks · 5 December 2026",
       "ticker": [
+        "Dior staged its first Irish runway with Donegal tweed, Irish lace and a renewed coat-dress for Fall 2027",
         "Zendaya debuted a lifted, light and deliberately undone pixie-mullet at the Dune: Part Three world premiere",
-        "Pantone named Aqua Splash 14-4812 its 2027 Color of the Year, opening a fresh direction for cream, French and cat-eye manicures",
-        "At Chanel’s Métiers d’Art 2027 show in Rome, feather-like wigs, towering updos and graphic shapes turned hair into part of the collection’s texture"
+        "Pantone named Aqua Splash 14-4812 its 2027 Color of the Year, opening a fresh direction for cream, French and cat-eye manicures"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "4 December 2026",
-        "updated": "Updated 4 December"
+        "date": "5 December 2026",
+        "updated": "Updated 5 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 4 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 5 Aralık 2026",
       "ticker": [
+        "Dior, İrlanda’daki ilk defilesini Donegal tüvidi, İrlanda danteli ve yenilenen ceket-elbise formuyla 2027 Sonbaharı için gerçekleştirdi",
         "Zendaya, Dune: Part Three dünya prömiyerinde yükseltilmiş, hafif ve bilerek dağınık bir pixie-mullet sergiledi",
-        "Pantone, Aqua Splash 14-4812’yi 2027 Yılın Rengi seçerek krem, Fransız ve kedi gözü manikürlere yeni bir yön açtı",
-        "Chanel’in Roma’daki Métiers d’Art 2027 defilesinde tüyü andıran peruklar, yüksek topuzlar ve grafik biçimler saçı koleksiyon dokusunun parçasına dönüştürdü"
+        "Pantone, Aqua Splash 14-4812’yi 2027 Yılın Rengi seçerek krem, Fransız ve kedi gözü manikürlere yeni bir yön açtı"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "4 Aralık 2026",
-        "updated": "Güncelleme: 4 Aralık"
+        "date": "5 Aralık 2026",
+        "updated": "Güncelleme: 5 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٤ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٥ ديسمبر ٢٠٢٦",
       "ticker": [
+        "أقامت ديور أول عرض لها في أيرلندا بتويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان المتجددة لخريف ٢٠٢٧",
         "ظهرت زندايا في العرض العالمي الأول لفيلم Dune: Part Three بقصة بيكسي–مالت مرتفعة وخفيفة وحرة الملمس عمداً",
-        "اختارت بانتون أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير الكريمي والفرنش وعين القطة",
-        "حوّل عرض شانيل Métiers d’Art 2027 في روما الشعر إلى جزء من نسيج المجموعة عبر قطع مستعارة شبيهة بالريش وتسريحات عالية وأشكال رسومية"
+        "اختارت بانتون أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير الكريمي والفرنش وعين القطة"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٤ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ٤ ديسمبر"
+        "date": "٥ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٥ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "dior-dublin-irish-craft-fall-2027",
+      "category": "fashion runway global-event dior irish-craft",
+      "tag": "رویداد جهانی و استایل",
+      "title": "نخستین شوی دیور (Dior) در ایرلند؛ صنایع‌دستی ایرلندی روی صحنه پاییز ۲۰۲۷",
+      "shortTitle": "دیور پاییز ۲۰۲۷ در دوبلین",
+      "summary": "دیور (Dior) مجموعه پاییز ۲۰۲۷ را در کتابخانه قدیمی ترینیتی دوبلین به نمایش گذاشت؛ رویدادی که تویید دانگال، توری ایرلندی و فرم کت–پیراهن را به زبان تازه جاناتان اندرسون پیوند زد.",
+      "date": "۱۳ آذر ۱۴۰۵",
+      "image": "img/beauty-news-dior-dublin-fall-2027.jpg",
+      "alt": "مدل مرد با پیراهن خاکستری بلند و کراوات روی صحنه شوی دیور در میان تندیس‌های کتابخانه قدیمی ترینیتی دوبلین",
+      "locales": {
+        "en": {
+          "tag": "Global event and style",
+          "title": "Dior’s first Irish runway puts local craft at the heart of Fall 2027",
+          "shortTitle": "Dior Fall 2027 in Dublin",
+          "summary": "Dior presented its Fall 2027 collection in Trinity College Dublin’s Old Library, linking Donegal tweed, Irish lace and the coat-dress to Jonathan Anderson’s evolving house vocabulary.",
+          "date": "4 December 2026",
+          "alt": "Male model in a long grey shirt and tie on the Dior runway among marble busts in Trinity College Dublin’s Old Library"
+        },
+        "tr": {
+          "tag": "Küresel etkinlik ve stil",
+          "title": "Dior’un İrlanda’daki ilk defilesi yerel zanaatı 2027 Sonbaharının merkezine taşıdı",
+          "shortTitle": "Dior 2027 Sonbaharı Dublin’de",
+          "summary": "Dior, 2027 Sonbahar koleksiyonunu Trinity College Dublin’in Eski Kütüphanesi’nde sundu; Donegal tüvidi, İrlanda danteli ve ceket-elbise formu Jonathan Anderson’ın gelişen moda evi diliyle buluştu.",
+          "date": "4 Aralık 2026",
+          "alt": "Trinity College Dublin Eski Kütüphanesi’ndeki Dior podyumunda mermer büstler arasında uzun gri gömlek ve kravat giyen erkek model"
+        },
+        "ar": {
+          "tag": "حدث عالمي وأناقة",
+          "title": "أول عرض لديور في أيرلندا يضع الحرف المحلية في قلب خريف ٢٠٢٧",
+          "shortTitle": "ديور خريف ٢٠٢٧ في دبلن",
+          "summary": "قدّمت ديور مجموعة خريف ٢٠٢٧ في المكتبة القديمة بكلية ترينيتي في دبلن، جامعةً بين تويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان ولغة جوناثان أندرسون المتطورة للدار.",
+          "date": "٤ ديسمبر ٢٠٢٦",
+          "alt": "عارض يرتدي قميصاً رمادياً طويلاً وربطة عنق على منصة ديور بين التماثيل الرخامية في مكتبة ترينيتي القديمة بدبلن"
+        }
+      }
+    },
     {
       "id": "zendaya-pixie-mullet-dune-three-premiere-2026",
       "category": "celebrity-beauty hair haircut global-event premiere",
@@ -208,44 +246,7 @@
           "alt": "لقطة قريبة لثلاثة أظافر مربعة بطلاء أزرق أخضر لامع بدرجة أكوا سبلاش على بشرة داكنة"
         }
       }
-    },
-    {
-      "id": "chanel-feathered-wigs-metiers-art-2027",
-      "category": "hair runway chanel metiers-art",
-      "tag": "مو و زیبایی صحنه",
-      "title": "کلاه‌گیس‌های پَرمانند شنل (Chanel)؛ مو به بافت اصلی نمایش رم بدل شد",
-      "shortTitle": "کلاه‌گیس‌های پَرمانند شنل در رم",
-      "summary": "شنل (Chanel) در نمایش Métiers d’Art 2027 رم، مو را هم‌ردیف بافت و تزیین لباس قرار داد؛ از کلاه‌گیس‌های پَرمانند تا شینیون‌های حجیم و فرم‌های تیز و کوتاه.",
-      "date": "۱۱ آذر ۱۴۰۵",
-      "image": "img/beauty-news-chanel-feathered-wigs-metiers-art-2027.jpg",
-      "alt": "مدل نمایش شنل با کلاه‌گیس لایه‌لایه قرمز تیره، عینک مشکی و کت پوشیده مشکی روی صحنه رم",
-      "locales": {
-        "en": {
-          "tag": "Runway hair and beauty",
-          "title": "Chanel’s feather-like wigs turn hair into texture in Rome",
-          "shortTitle": "Chanel’s feather-like wigs in Rome",
-          "summary": "At Chanel’s Métiers d’Art 2027 show in Rome, hair was treated like part of the collection’s surface and ornament, from feather-like wigs to towering updos and sharp crops.",
-          "date": "2 December 2026",
-          "alt": "Chanel runway model wearing a layered deep-red wig, black sunglasses and a covered black jacket in Rome"
-        },
-        "tr": {
-          "tag": "Podyum saçı ve güzellik",
-          "title": "Chanel’in tüyü andıran perukları Roma’da saçı dokuya dönüştürdü",
-          "shortTitle": "Chanel’in Roma’daki tüyü andıran perukları",
-          "summary": "Chanel Métiers d’Art 2027 Roma defilesinde saç, tüyü andıran peruklardan yükselen topuzlara ve keskin kısa modellere kadar koleksiyonun yüzeyi ve süslemesi gibi ele alındı.",
-          "date": "2 Aralık 2026",
-          "alt": "Roma’daki Chanel defilesinde katlı koyu kırmızı peruk, siyah güneş gözlüğü ve kapalı siyah ceket giyen model"
-        },
-        "ar": {
-          "tag": "شعر وجمال العروض",
-          "title": "شعر مستعار شبيه بالريش من شانيل يحوّل الشعر إلى نسيج في روما",
-          "shortTitle": "شعر شانيل المستعار الشبيه بالريش في روما",
-          "summary": "عامل عرض شانيل Métiers d’Art 2027 في روما الشعر كجزء من سطح المجموعة وزخرفتها، من الشعر المستعار الشبيه بالريش إلى التسريحات العالية والقصات القصيرة الحادة.",
-          "date": "٢ ديسمبر ٢٠٢٦",
-          "alt": "عارضة في عرض شانيل بروما ترتدي شعراً مستعاراً أحمر داكناً متعدد الطبقات ونظارة سوداء وسترة سوداء محتشمة"
-        }
-      }
     }
   ],
-  "homeStoriesVersion": "2026-12-04a"
+  "homeStoriesVersion": "2026-12-05a"
 }
