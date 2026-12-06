@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-05a",
+  "version": "2026-12-06a",
   "files": [
+    "beauty-news-2026-12-06.js",
     "beauty-news-2026-12-05.js",
     "beauty-news-2026-12-04.js",
     "beauty-news-2026-12-03.js",
@@ -74,68 +75,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "kim-kardashian-cashmere-brown-hair-2026",
     "dior-dublin-irish-craft-fall-2027",
-    "zendaya-pixie-mullet-dune-three-premiere-2026",
     "pantone-aqua-splash-manicure-2027"
   ],
   "latestStoryIds": [
+    "kim-kardashian-cashmere-brown-hair-2026",
     "dior-dublin-irish-craft-fall-2027",
-    "zendaya-pixie-mullet-dune-three-premiere-2026",
     "pantone-aqua-splash-manicure-2027"
   ],
-  "latestLabel": "منتخب ۱۴ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۱۵ آذر ۱۴۰۵",
   "ticker": [
+    "کیم کارداشیان (Kim Kardashian) با «قهوه‌ای کشمیری» به قهوه‌ای براق و چندبعدی با بازتاب مسی بسیار نرم رسید",
     "دیور (Dior) نخستین شوی خود در ایرلند را با تویید دانگال، توری ایرلندی و بازخوانی فرم کت–پیراهن برای پاییز ۲۰۲۷ برگزار کرد",
-    "زندایا (Zendaya) در نخستین نمایش جهانی «تل‌ماسه: قسمت سوم» با پیکسی–مالتی پرحجم، سبک و عمداً نامرتب ظاهر شد",
     "پنتون (Pantone) آکوا اسپلش 14-4812 را رنگ سال ۲۰۲۷ معرفی کرد؛ آبی‌سبزی تازه برای مانیکورهای کرمی، فرنچ و کت‌آی"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۱۴ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۱۴ آذر"
+    "date": "۱۵ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۱۵ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 5 December 2026",
+      "latestLabel": "Editor’s picks · 6 December 2026",
       "ticker": [
+        "Kim Kardashian’s “cashmere brown” brings a soft copper glow and dimensional shine to winter brunette",
         "Dior staged its first Irish runway with Donegal tweed, Irish lace and a renewed coat-dress for Fall 2027",
-        "Zendaya debuted a lifted, light and deliberately undone pixie-mullet at the Dune: Part Three world premiere",
         "Pantone named Aqua Splash 14-4812 its 2027 Color of the Year, opening a fresh direction for cream, French and cat-eye manicures"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "5 December 2026",
-        "updated": "Updated 5 December"
+        "date": "6 December 2026",
+        "updated": "Updated 6 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 5 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 6 Aralık 2026",
       "ticker": [
+        "Kim Kardashian’ın “kaşmir kahvesi” kış kumralına yumuşak bakır ışıltı ve çok boyutlu parlaklık kattı",
         "Dior, İrlanda’daki ilk defilesini Donegal tüvidi, İrlanda danteli ve yenilenen ceket-elbise formuyla 2027 Sonbaharı için gerçekleştirdi",
-        "Zendaya, Dune: Part Three dünya prömiyerinde yükseltilmiş, hafif ve bilerek dağınık bir pixie-mullet sergiledi",
         "Pantone, Aqua Splash 14-4812’yi 2027 Yılın Rengi seçerek krem, Fransız ve kedi gözü manikürlere yeni bir yön açtı"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "5 Aralık 2026",
-        "updated": "Güncelleme: 5 Aralık"
+        "date": "6 Aralık 2026",
+        "updated": "Güncelleme: 6 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٥ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٦ ديسمبر ٢٠٢٦",
       "ticker": [
+        "يمنح «البني الكشميري» لكيم كارداشيان البني الشتوي وهجاً نحاسياً ناعماً ولمعاناً متعدد الأبعاد",
         "أقامت ديور أول عرض لها في أيرلندا بتويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان المتجددة لخريف ٢٠٢٧",
-        "ظهرت زندايا في العرض العالمي الأول لفيلم Dune: Part Three بقصة بيكسي–مالت مرتفعة وخفيفة وحرة الملمس عمداً",
         "اختارت بانتون أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير الكريمي والفرنش وعين القطة"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٥ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ٥ ديسمبر"
+        "date": "٦ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٦ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "kim-kardashian-cashmere-brown-hair-2026",
+      "category": "celebrity hair hair-color winter-trend",
+      "tag": "رنگ موی سلبریتی",
+      "title": "«قهوه‌ای کشمیری» کیم کارداشیان (Kim Kardashian)؛ قهوه‌ای نرم با بازتاب مسی",
+      "shortTitle": "قهوه‌ای کشمیری کیم کارداشیان",
+      "summary": "کیم کارداشیان (Kim Kardashian) رنگ مشکی بسیار تیره همیشگی را با قهوه‌ای براق و چندبعدی عوض کرد؛ رنگی که دیمیتریس جیانتوس آن را «قهوه‌ای کشمیری» نامیده و رگه مسی بسیار ملایمی دارد.",
+      "date": "۱۳ آذر ۱۴۰۵",
+      "image": "img/beauty-news-kim-kardashian-cashmere-brown-2026.jpg",
+      "alt": "نمای نزدیک مو و صورت کیم کارداشیان با رنگ قهوه‌ای کشمیری براق، فرق عمیق کنار و موج‌های حجیم",
+      "locales": {
+        "en": {
+          "tag": "Celebrity hair color",
+          "title": "Kim Kardashian’s “cashmere brown” softens brunette with a copper glow",
+          "shortTitle": "Kim Kardashian’s cashmere brown",
+          "summary": "Kim Kardashian has exchanged her familiar near-black hair for a glossy, dimensional brunette that Dimitris Giannetos calls “cashmere brown,” defined by a very soft copper cast.",
+          "date": "4 December 2026",
+          "alt": "Close view of Kim Kardashian’s glossy cashmere-brown hair with a deep side part and voluminous waves"
+        },
+        "tr": {
+          "tag": "Ünlü saç rengi",
+          "title": "Kim Kardashian’ın “kaşmir kahvesi” bakır ışıltıyla kumralı yumuşattı",
+          "shortTitle": "Kim Kardashian’ın kaşmir kahvesi",
+          "summary": "Kim Kardashian, alışıldık siyaha yakın saçını Dimitris Giannetos’un “kaşmir kahvesi” adını verdiği, çok hafif bakır yansımalı parlak ve çok boyutlu bir kumralla değiştirdi.",
+          "date": "4 Aralık 2026",
+          "alt": "Kim Kardashian’ın derin yan ayrımlı, hacimli dalgalı ve parlak kaşmir kahvesi saçının yakın görünümü"
+        },
+        "ar": {
+          "tag": "لون شعر النجمات",
+          "title": "«البني الكشميري» لكيم كارداشيان ينعّم البني بوهج نحاسي",
+          "shortTitle": "البني الكشميري لكيم كارداشيان",
+          "summary": "استبدلت كيم كارداشيان شعرها المعتاد القريب من الأسود ببني لامع متعدد الأبعاد سمّاه ديميتريس جيانيتوس «البني الكشميري»، مع انعكاس نحاسي بالغ النعومة.",
+          "date": "٤ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لشعر كيم كارداشيان البني الكشميري اللامع مع فرق جانبي عميق وتموجات كثيفة"
+        }
+      }
+    },
     {
       "id": "dior-dublin-irish-craft-fall-2027",
       "category": "fashion runway global-event dior irish-craft",
@@ -170,43 +208,6 @@
           "summary": "قدّمت ديور مجموعة خريف ٢٠٢٧ في المكتبة القديمة بكلية ترينيتي في دبلن، جامعةً بين تويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان ولغة جوناثان أندرسون المتطورة للدار.",
           "date": "٤ ديسمبر ٢٠٢٦",
           "alt": "عارض يرتدي قميصاً رمادياً طويلاً وربطة عنق على منصة ديور بين التماثيل الرخامية في مكتبة ترينيتي القديمة بدبلن"
-        }
-      }
-    },
-    {
-      "id": "zendaya-pixie-mullet-dune-three-premiere-2026",
-      "category": "celebrity-beauty hair haircut global-event premiere",
-      "tag": "موی سلبریتی و فرش قرمز",
-      "title": "پیکسی–مالت (pixie-mullet) زندایا (Zendaya)؛ کوتاهی نامرتب روی فرش قرمز",
-      "shortTitle": "پیکسی–مالت تازه زندایا",
-      "summary": "زندایا (Zendaya) در نخستین نمایش جهانی «تل‌ماسه: قسمت سوم» (Dune: Part Three) با ترکیب پیکسی و مالت ظاهر شد؛ کوتاهی‌ای با تاج پرحجم، کناره‌های جمع‌وجور و رشته‌های بلندتر در پشت گردن.",
-      "date": "۱۱ آذر ۱۴۰۵",
-      "image": "img/beauty-news-zendaya-pixie-mullet-dune-three-2026.jpg",
-      "alt": "نمای نزدیک مو و صورت زندایا با کوتاهی پیکسی–مالت مشکی، بافت نامرتب روی تاج و رشته‌های بلندتر کنار گوش",
-      "locales": {
-        "en": {
-          "tag": "Celebrity hair and red carpet",
-          "title": "Zendaya’s pixie-mullet brings undone texture to the red carpet",
-          "shortTitle": "Zendaya’s new pixie-mullet",
-          "summary": "Zendaya arrived at the Dune: Part Three world premiere with a pixie-mullet hybrid defined by a lifted crown, close sides and longer, wispy pieces at the nape.",
-          "date": "2 December 2026",
-          "alt": "Close view of Zendaya’s black pixie-mullet with undone crown texture and longer pieces beside the ears"
-        },
-        "tr": {
-          "tag": "Ünlü saçı ve kırmızı halı",
-          "title": "Zendaya’nın pixie-mullet’ı kırmızı halıya dağınık doku taşıdı",
-          "shortTitle": "Zendaya’nın yeni pixie-mullet’ı",
-          "summary": "Zendaya, Dune: Part Three dünya prömiyerine yükseltilmiş tepe, kısa yanlar ve ensede uzayan ince tutamlarla tanımlanan pixie-mullet meleziyle katıldı.",
-          "date": "2 Aralık 2026",
-          "alt": "Zendaya’nın dağınık tepe dokulu ve kulak yanında daha uzun tutamlı siyah pixie-mullet saçının yakın görünümü"
-        },
-        "ar": {
-          "tag": "شعر النجمات والسجادة الحمراء",
-          "title": "قصة زندايا الممزوجة بين البيكسي والمالت تنقل الملمس الحر إلى السجادة الحمراء",
-          "shortTitle": "قصة البيكسي–مالت الجديدة لزندايا",
-          "summary": "ظهرت زندايا في العرض العالمي الأول لفيلم Dune: Part Three بقصة تمزج البيكسي والمالت، مع حجم أعلى الرأس وجانبين قصيرين وخصل أطول وخفيفة عند مؤخرة الرقبة.",
-          "date": "٢ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لقصة زندايا السوداء الممزوجة بين البيكسي والمالت مع نسيج حر أعلى الرأس وخصل أطول بجانب الأذنين"
         }
       }
     },
@@ -248,5 +249,5 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-05a"
+  "homeStoriesVersion": "2026-12-06a"
 }
