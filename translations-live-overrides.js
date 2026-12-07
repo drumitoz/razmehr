@@ -3,19 +3,22 @@
 
   const liveOverrides = {
     en: {
-      "۳۶۴ نفر خریداری کرده‌اند": "364 people have purchased this course",
+      "+۴۰۰ نفر خریداری کرده‌اند": "400+ people have purchased this course",
       "در حال برگزاری": "Course in Progress",
-      "پایان یافته": "Course Completed"
+      "پایان یافته": "Course Completed",
+      "این دوره پایان یافته است": "This course has ended"
     },
     tr: {
-      "۳۶۴ نفر خریداری کرده‌اند": "364 kişi bu eğitimi satın aldı",
+      "+۴۰۰ نفر خریداری کرده‌اند": "400'den fazla kişi bu eğitimi satın aldı",
       "در حال برگزاری": "Eğitim Devam Ediyor",
-      "پایان یافته": "Eğitim Tamamlandı"
+      "پایان یافته": "Eğitim Tamamlandı",
+      "این دوره پایان یافته است": "Bu eğitim sona erdi"
     },
     ar: {
-      "۳۶۴ نفر خریداری کرده‌اند": "اشترى هذه الدورة 364 شخصًا",
+      "+۴۰۰ نفر خریداری کرده‌اند": "اشترى هذه الدورة أكثر من 400 شخص",
       "در حال برگزاری": "الدورة جارية الآن",
-      "پایان یافته": "انتهت الدورة"
+      "پایان یافته": "انتهت الدورة",
+      "این دوره پایان یافته است": "انتهت هذه الدورة"
     }
   };
 
