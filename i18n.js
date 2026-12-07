@@ -11,7 +11,7 @@
   let selection = 0;
   const loadedLanguages = new Set(['fa']);
   const scripts = new Map();
-  const version = '20261107-perf1';
+  const version = '20261207-course-status1';
   const languageNames = { fa: 'فارسی', en: 'English', tr: 'Türkçe', ar: 'العربية' };
   const messages = {
     fa: ['در حال بارگیری زبان', 'زبان بارگیری نشد؛ دوباره انتخاب کنید.'],
