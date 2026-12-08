@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-06a",
+  "version": "2026-12-08a",
   "files": [
+    "beauty-news-2026-12-08.js",
     "beauty-news-2026-12-06.js",
     "beauty-news-2026-12-05.js",
     "beauty-news-2026-12-04.js",
@@ -75,68 +76,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "jennifer-lopez-chrome-magnetic-manicure-2026",
     "kim-kardashian-cashmere-brown-hair-2026",
-    "dior-dublin-irish-craft-fall-2027",
-    "pantone-aqua-splash-manicure-2027"
+    "dior-dublin-irish-craft-fall-2027"
   ],
   "latestStoryIds": [
+    "jennifer-lopez-chrome-magnetic-manicure-2026",
     "kim-kardashian-cashmere-brown-hair-2026",
-    "dior-dublin-irish-craft-fall-2027",
-    "pantone-aqua-splash-manicure-2027"
+    "dior-dublin-irish-craft-fall-2027"
   ],
-  "latestLabel": "منتخب ۱۵ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۱۷ آذر ۱۴۰۵",
   "ticker": [
+    "جنیفر لوپز (Jennifer Lopez) با مانیکور «کروم مغناطیسی» آینه صورتی را با خط نور کت‌آی ترکیب کرد",
     "کیم کارداشیان (Kim Kardashian) با «قهوه‌ای کشمیری» به قهوه‌ای براق و چندبعدی با بازتاب مسی بسیار نرم رسید",
-    "دیور (Dior) نخستین شوی خود در ایرلند را با تویید دانگال، توری ایرلندی و بازخوانی فرم کت–پیراهن برای پاییز ۲۰۲۷ برگزار کرد",
-    "پنتون (Pantone) آکوا اسپلش 14-4812 را رنگ سال ۲۰۲۷ معرفی کرد؛ آبی‌سبزی تازه برای مانیکورهای کرمی، فرنچ و کت‌آی"
+    "دیور (Dior) نخستین شوی خود در ایرلند را با تویید دانگال، توری ایرلندی و بازخوانی فرم کت–پیراهن برای پاییز ۲۰۲۷ برگزار کرد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۱۵ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۱۵ آذر"
+    "date": "۱۷ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۱۷ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 6 December 2026",
+      "latestLabel": "Editor’s picks · 8 December 2026",
       "ticker": [
+        "Jennifer Lopez’s “chrome magnetic” manicure layers pink mirror shine with a moving cat-eye highlight",
         "Kim Kardashian’s “cashmere brown” brings a soft copper glow and dimensional shine to winter brunette",
-        "Dior staged its first Irish runway with Donegal tweed, Irish lace and a renewed coat-dress for Fall 2027",
-        "Pantone named Aqua Splash 14-4812 its 2027 Color of the Year, opening a fresh direction for cream, French and cat-eye manicures"
+        "Dior staged its first Irish runway with Donegal tweed, Irish lace and a renewed coat-dress for Fall 2027"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "6 December 2026",
-        "updated": "Updated 6 December"
+        "date": "8 December 2026",
+        "updated": "Updated 8 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 6 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 8 Aralık 2026",
       "ticker": [
+        "Jennifer Lopez’in “manyetik krom” manikürü pembe ayna parlaklığını hareketli kedi gözü ışığıyla birleştirdi",
         "Kim Kardashian’ın “kaşmir kahvesi” kış kumralına yumuşak bakır ışıltı ve çok boyutlu parlaklık kattı",
-        "Dior, İrlanda’daki ilk defilesini Donegal tüvidi, İrlanda danteli ve yenilenen ceket-elbise formuyla 2027 Sonbaharı için gerçekleştirdi",
-        "Pantone, Aqua Splash 14-4812’yi 2027 Yılın Rengi seçerek krem, Fransız ve kedi gözü manikürlere yeni bir yön açtı"
+        "Dior, İrlanda’daki ilk defilesini Donegal tüvidi, İrlanda danteli ve yenilenen ceket-elbise formuyla 2027 Sonbaharı için gerçekleştirdi"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "6 Aralık 2026",
-        "updated": "Güncelleme: 6 Aralık"
+        "date": "8 Aralık 2026",
+        "updated": "Güncelleme: 8 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٦ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٨ ديسمبر ٢٠٢٦",
       "ticker": [
+        "يجمع مانيكير «الكروم المغناطيسي» لجنيفر لوبيز بريق المرآة الوردي مع خط ضوء متحرك بتأثير عين القطة",
         "يمنح «البني الكشميري» لكيم كارداشيان البني الشتوي وهجاً نحاسياً ناعماً ولمعاناً متعدد الأبعاد",
-        "أقامت ديور أول عرض لها في أيرلندا بتويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان المتجددة لخريف ٢٠٢٧",
-        "اختارت بانتون أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير الكريمي والفرنش وعين القطة"
+        "أقامت ديور أول عرض لها في أيرلندا بتويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان المتجددة لخريف ٢٠٢٧"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٦ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ٦ ديسمبر"
+        "date": "٨ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٨ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "jennifer-lopez-chrome-magnetic-manicure-2026",
+      "category": "celebrity nails manicure chrome cat-eye holiday-trend",
+      "tag": "مانیکور سلبریتی",
+      "title": "مانیکور «کروم مغناطیسی» جنیفر لوپز (Jennifer Lopez)؛ آینه و کت‌آی در یک قاب",
+      "shortTitle": "کروم مغناطیسی جنیفر لوپز",
+      "summary": "جنیفر لوپز (Jennifer Lopez) برای اجرای ابوظبی، مانیکوری بادامی با پایه کروم صورتی و درخشش مغناطیسی انتخاب کرد؛ ترکیبی که تام باچیک آن را «کروم مغناطیسی» نامیده است.",
+      "date": "۱۶ آذر ۱۴۰۵",
+      "image": "img/beauty-news-jennifer-lopez-chrome-magnetic-2026.jpg",
+      "alt": "نمای نزدیک دست جنیفر لوپز با ناخن‌های بادامی بلند، کروم صورتی آینه‌ای و خط درخشش مغناطیسی",
+      "locales": {
+        "en": {
+          "tag": "Celebrity manicure",
+          "title": "Jennifer Lopez’s “chrome magnetic” manicure layers mirror shine with cat-eye light",
+          "shortTitle": "Jennifer Lopez’s chrome magnetic nails",
+          "summary": "Jennifer Lopez chose almond nails with a pink mirror-chrome base and magnetic shimmer for her Abu Dhabi performance, a hybrid Tom Bachik calls “chrome magnetic.”",
+          "date": "7 December 2026",
+          "alt": "Close view of Jennifer Lopez’s hand with long almond nails, pink mirror chrome and a magnetic line of light"
+        },
+        "tr": {
+          "tag": "Ünlü manikürü",
+          "title": "Jennifer Lopez’in “manyetik krom” manikürü ayna parlaklığını kedi gözü ışığıyla buluşturdu",
+          "shortTitle": "Jennifer Lopez’in manyetik krom tırnakları",
+          "summary": "Jennifer Lopez, Abu Dabi performansı için pembe ayna krom tabanlı ve manyetik ışıltılı badem tırnaklar seçti; Tom Bachik bu birleşime “manyetik krom” adını verdi.",
+          "date": "7 Aralık 2026",
+          "alt": "Jennifer Lopez’in uzun badem tırnaklı elinin pembe ayna krom ve manyetik ışık çizgisiyle yakın görünümü"
+        },
+        "ar": {
+          "tag": "مانيكير النجمات",
+          "title": "مانيكير «الكروم المغناطيسي» لجنيفر لوبيز يجمع بريق المرآة وضوء عين القطة",
+          "shortTitle": "أظافر جنيفر لوبيز بالكروم المغناطيسي",
+          "summary": "اختارت جنيفر لوبيز أظافر لوزية بقاعدة كروم وردية مرآوية ولمعان مغناطيسي لحفلها في أبوظبي، في تركيبة سمّاها توم باشيك «الكروم المغناطيسي».",
+          "date": "٧ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة ليد جنيفر لوبيز بأظافر لوزية طويلة وكروم وردي مرآوي وخط ضوء مغناطيسي"
+        }
+      }
+    },
     {
       "id": "kim-kardashian-cashmere-brown-hair-2026",
       "category": "celebrity hair hair-color winter-trend",
@@ -210,44 +248,7 @@
           "alt": "عارض يرتدي قميصاً رمادياً طويلاً وربطة عنق على منصة ديور بين التماثيل الرخامية في مكتبة ترينيتي القديمة بدبلن"
         }
       }
-    },
-    {
-      "id": "pantone-aqua-splash-manicure-2027",
-      "category": "nails manicure color-trend pantone",
-      "tag": "رنگ سال و مانیکور",
-      "title": "آکوا اسپلش (Aqua Splash) پنتون؛ رنگ سال ۲۰۲۷ روی ناخن‌ها",
-      "shortTitle": "مانیکورهای آکوا اسپلش ۲۰۲۷",
-      "summary": "پنتون (Pantone) آبی‌سبز روشن «آکوا اسپلش 14-4812» را رنگ سال ۲۰۲۷ معرفی کرد؛ رنگی که از لاک کرمی یکدست تا فرنچ، درخشش و افکت کت‌آی، مسیر تازه‌ای برای مانیکور می‌سازد.",
-      "date": "۱۰ آذر ۱۴۰۵",
-      "image": "img/beauty-news-pantone-aqua-splash-nails-2027.jpg",
-      "alt": "نمای نزدیک سه ناخن مربعی با لاک آبی‌سبز آکوا اسپلش براق روی پوست تیره",
-      "locales": {
-        "en": {
-          "tag": "Color of the Year and nails",
-          "title": "Pantone Aqua Splash: the 2027 Color of the Year reaches manicures",
-          "shortTitle": "Aqua Splash manicures for 2027",
-          "summary": "Pantone has named the bright blue-green Aqua Splash 14-4812 its 2027 Color of the Year, opening a new manicure direction across solid creams, French tips, shimmer and cat-eye finishes.",
-          "date": "1 December 2026",
-          "alt": "Close-up of three square nails painted in glossy Aqua Splash blue-green polish on dark skin"
-        },
-        "tr": {
-          "tag": "Yılın rengi ve manikür",
-          "title": "Pantone Aqua Splash: 2027’nin rengi maniküre taşınıyor",
-          "shortTitle": "2027 için Aqua Splash manikürleri",
-          "summary": "Pantone, parlak mavi-yeşil Aqua Splash 14-4812’yi 2027 Yılın Rengi seçti; bu ton düz krem ojeden Fransız uçlara, ışıltıdan kedi gözü bitişine uzanan yeni bir manikür yönü açıyor.",
-          "date": "1 Aralık 2026",
-          "alt": "Koyu ten üzerinde parlak Aqua Splash mavi-yeşil ojeli üç kare tırnağın yakın görünümü"
-        },
-        "ar": {
-          "tag": "لون العام والمانيكير",
-          "title": "أكوا سبلاش من بانتون: لون ٢٠٢٧ يصل إلى المانيكير",
-          "shortTitle": "مانيكير أكوا سبلاش لعام ٢٠٢٧",
-          "summary": "اختارت بانتون الدرجة الزرقاء الخضراء المشرقة أكوا سبلاش 14-4812 لوناً لعام ٢٠٢٧، فاتحة اتجاهاً جديداً للمانيكير من الطلاء الكريمي والفرنش إلى اللمعان وتأثير عين القطة.",
-          "date": "١ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لثلاثة أظافر مربعة بطلاء أزرق أخضر لامع بدرجة أكوا سبلاش على بشرة داكنة"
-        }
-      }
     }
   ],
-  "homeStoriesVersion": "2026-12-06a"
+  "homeStoriesVersion": "2026-12-08a"
 }
