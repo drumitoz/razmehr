@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-08a",
+  "version": "2026-12-09a",
   "files": [
+    "beauty-news-2026-12-09.js",
     "beauty-news-2026-12-08.js",
     "beauty-news-2026-12-06.js",
     "beauty-news-2026-12-05.js",
@@ -76,68 +77,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "pinterest-royalberry-beauty-trend-2027",
     "jennifer-lopez-chrome-magnetic-manicure-2026",
-    "kim-kardashian-cashmere-brown-hair-2026",
     "dior-dublin-irish-craft-fall-2027"
   ],
   "latestStoryIds": [
+    "pinterest-royalberry-beauty-trend-2027",
     "jennifer-lopez-chrome-magnetic-manicure-2026",
-    "kim-kardashian-cashmere-brown-hair-2026",
     "dior-dublin-irish-craft-fall-2027"
   ],
-  "latestLabel": "منتخب ۱۷ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۱۸ آذر ۱۴۰۵",
   "ticker": [
+    "پینترست (Pinterest) ترکیب بنفش و قرمز «رویال‌بری» را با رشد جست‌وجو در میکاپ و رنگ مو، یکی از مسیرهای زیبایی ۲۰۲۷ می‌داند",
     "جنیفر لوپز (Jennifer Lopez) با مانیکور «کروم مغناطیسی» آینه صورتی را با خط نور کت‌آی ترکیب کرد",
-    "کیم کارداشیان (Kim Kardashian) با «قهوه‌ای کشمیری» به قهوه‌ای براق و چندبعدی با بازتاب مسی بسیار نرم رسید",
     "دیور (Dior) نخستین شوی خود در ایرلند را با تویید دانگال، توری ایرلندی و بازخوانی فرم کت–پیراهن برای پاییز ۲۰۲۷ برگزار کرد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۱۷ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۱۷ آذر"
+    "date": "۱۸ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۱۸ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 8 December 2026",
+      "latestLabel": "Editor’s picks · 9 December 2026",
       "ticker": [
+        "Pinterest identifies purple-and-red Royalberry as a 2027 beauty direction, backed by rising searches in makeup and hair colour",
         "Jennifer Lopez’s “chrome magnetic” manicure layers pink mirror shine with a moving cat-eye highlight",
-        "Kim Kardashian’s “cashmere brown” brings a soft copper glow and dimensional shine to winter brunette",
         "Dior staged its first Irish runway with Donegal tweed, Irish lace and a renewed coat-dress for Fall 2027"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "8 December 2026",
-        "updated": "Updated 8 December"
+        "date": "9 December 2026",
+        "updated": "Updated 9 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 8 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 9 Aralık 2026",
       "ticker": [
+        "Pinterest, makyaj ve saç renginde yükselen aramalarla mor-kırmızı Royalberry’yi 2027 güzellik yönlerinden biri olarak gösteriyor",
         "Jennifer Lopez’in “manyetik krom” manikürü pembe ayna parlaklığını hareketli kedi gözü ışığıyla birleştirdi",
-        "Kim Kardashian’ın “kaşmir kahvesi” kış kumralına yumuşak bakır ışıltı ve çok boyutlu parlaklık kattı",
         "Dior, İrlanda’daki ilk defilesini Donegal tüvidi, İrlanda danteli ve yenilenen ceket-elbise formuyla 2027 Sonbaharı için gerçekleştirdi"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "8 Aralık 2026",
-        "updated": "Güncelleme: 8 Aralık"
+        "date": "9 Aralık 2026",
+        "updated": "Güncelleme: 9 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٨ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٩ ديسمبر ٢٠٢٦",
       "ticker": [
+        "تضع Pinterest «رويال بيري» البنفسجي الأحمر ضمن اتجاهات جمال ٢٠٢٧ مع ارتفاع البحث عنه في المكياج ولون الشعر",
         "يجمع مانيكير «الكروم المغناطيسي» لجنيفر لوبيز بريق المرآة الوردي مع خط ضوء متحرك بتأثير عين القطة",
-        "يمنح «البني الكشميري» لكيم كارداشيان البني الشتوي وهجاً نحاسياً ناعماً ولمعاناً متعدد الأبعاد",
         "أقامت ديور أول عرض لها في أيرلندا بتويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان المتجددة لخريف ٢٠٢٧"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٨ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ٨ ديسمبر"
+        "date": "٩ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٩ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "pinterest-royalberry-beauty-trend-2027",
+      "category": "beauty-trend makeup hair-color color-trend pinterest 2027",
+      "tag": "پیش‌بینی ترند زیبایی",
+      "title": "رویال‌بری (Royalberry)؛ بنفش و قرمز در پیش‌بینی زیبایی ۲۰۲۷ پینترست",
+      "shortTitle": "رویال‌بری؛ بنفش و قرمز ۲۰۲۷",
+      "summary": "پینترست (Pinterest) در گزارش ترندهای ۲۰۲۷، ترکیب بنفشِ عمیق و قرمزِ رسیده را «رویال‌بری» نامیده؛ جهتی که داده‌های جست‌وجوی این پلتفرم برای میکاپ و رنگ مو رو به رشد نشان می‌دهد.",
+      "date": "۱۷ آذر ۱۴۰۵",
+      "image": "img/beauty-news-pinterest-royalberry-2027.jpg",
+      "alt": "نمای نزدیک میکاپ رویال‌بری با خط چشم بنفش، لب قرمز و ناخن‌های بادامی بنفش–قرمز",
+      "locales": {
+        "en": {
+          "tag": "Beauty trend forecast",
+          "title": "Royalberry puts purple and red at the centre of Pinterest’s 2027 beauty forecast",
+          "shortTitle": "Royalberry purple and red for 2027",
+          "summary": "Pinterest’s 2027 trend report names the pairing of saturated purple and ripe red “Royalberry,” with platform search data pointing to growing interest in the combination across makeup and hair colour.",
+          "date": "8 December 2026",
+          "alt": "Close view of Royalberry makeup with purple winged liner, red lips and purple-red almond nails"
+        },
+        "tr": {
+          "tag": "Güzellik trend öngörüsü",
+          "title": "Royalberry, Pinterest’in 2027 güzellik öngörüsünde mor ile kırmızıyı merkeze taşıyor",
+          "shortTitle": "2027 için Royalberry moru ve kırmızısı",
+          "summary": "Pinterest’in 2027 trend raporu, doygun mor ile olgun kırmızı birlikteliğine “Royalberry” adını veriyor; platform arama verileri bu birleşime makyaj ve saç renginde ilginin arttığını gösteriyor.",
+          "date": "8 Aralık 2026",
+          "alt": "Mor kuyruklu eyeliner, kırmızı dudak ve mor-kırmızı badem tırnaklarla Royalberry makyajının yakın görünümü"
+        },
+        "ar": {
+          "tag": "توقعات اتجاهات الجمال",
+          "title": "«رويال بيري» يضع البنفسجي والأحمر في قلب توقعات Pinterest لجمال ٢٠٢٧",
+          "shortTitle": "بنفسجي وأحمر «رويال بيري» لعام ٢٠٢٧",
+          "summary": "يسمّي تقرير Pinterest لاتجاهات ٢٠٢٧ مزج البنفسجي المشبع والأحمر الناضج «رويال بيري»، فيما تشير بيانات البحث على المنصة إلى اهتمام متزايد به في المكياج ولون الشعر.",
+          "date": "٨ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لمكياج رويال بيري بخط عين بنفسجي وشفاه حمراء وأظافر لوزية بنفسجية حمراء"
+        }
+      }
+    },
     {
       "id": "jennifer-lopez-chrome-magnetic-manicure-2026",
       "category": "celebrity nails manicure chrome cat-eye holiday-trend",
@@ -172,43 +210,6 @@
           "summary": "اختارت جنيفر لوبيز أظافر لوزية بقاعدة كروم وردية مرآوية ولمعان مغناطيسي لحفلها في أبوظبي، في تركيبة سمّاها توم باشيك «الكروم المغناطيسي».",
           "date": "٧ ديسمبر ٢٠٢٦",
           "alt": "لقطة قريبة ليد جنيفر لوبيز بأظافر لوزية طويلة وكروم وردي مرآوي وخط ضوء مغناطيسي"
-        }
-      }
-    },
-    {
-      "id": "kim-kardashian-cashmere-brown-hair-2026",
-      "category": "celebrity hair hair-color winter-trend",
-      "tag": "رنگ موی سلبریتی",
-      "title": "«قهوه‌ای کشمیری» کیم کارداشیان (Kim Kardashian)؛ قهوه‌ای نرم با بازتاب مسی",
-      "shortTitle": "قهوه‌ای کشمیری کیم کارداشیان",
-      "summary": "کیم کارداشیان (Kim Kardashian) رنگ مشکی بسیار تیره همیشگی را با قهوه‌ای براق و چندبعدی عوض کرد؛ رنگی که دیمیتریس جیانتوس آن را «قهوه‌ای کشمیری» نامیده و رگه مسی بسیار ملایمی دارد.",
-      "date": "۱۳ آذر ۱۴۰۵",
-      "image": "img/beauty-news-kim-kardashian-cashmere-brown-2026.jpg",
-      "alt": "نمای نزدیک مو و صورت کیم کارداشیان با رنگ قهوه‌ای کشمیری براق، فرق عمیق کنار و موج‌های حجیم",
-      "locales": {
-        "en": {
-          "tag": "Celebrity hair color",
-          "title": "Kim Kardashian’s “cashmere brown” softens brunette with a copper glow",
-          "shortTitle": "Kim Kardashian’s cashmere brown",
-          "summary": "Kim Kardashian has exchanged her familiar near-black hair for a glossy, dimensional brunette that Dimitris Giannetos calls “cashmere brown,” defined by a very soft copper cast.",
-          "date": "4 December 2026",
-          "alt": "Close view of Kim Kardashian’s glossy cashmere-brown hair with a deep side part and voluminous waves"
-        },
-        "tr": {
-          "tag": "Ünlü saç rengi",
-          "title": "Kim Kardashian’ın “kaşmir kahvesi” bakır ışıltıyla kumralı yumuşattı",
-          "shortTitle": "Kim Kardashian’ın kaşmir kahvesi",
-          "summary": "Kim Kardashian, alışıldık siyaha yakın saçını Dimitris Giannetos’un “kaşmir kahvesi” adını verdiği, çok hafif bakır yansımalı parlak ve çok boyutlu bir kumralla değiştirdi.",
-          "date": "4 Aralık 2026",
-          "alt": "Kim Kardashian’ın derin yan ayrımlı, hacimli dalgalı ve parlak kaşmir kahvesi saçının yakın görünümü"
-        },
-        "ar": {
-          "tag": "لون شعر النجمات",
-          "title": "«البني الكشميري» لكيم كارداشيان ينعّم البني بوهج نحاسي",
-          "shortTitle": "البني الكشميري لكيم كارداشيان",
-          "summary": "استبدلت كيم كارداشيان شعرها المعتاد القريب من الأسود ببني لامع متعدد الأبعاد سمّاه ديميتريس جيانيتوس «البني الكشميري»، مع انعكاس نحاسي بالغ النعومة.",
-          "date": "٤ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لشعر كيم كارداشيان البني الكشميري اللامع مع فرق جانبي عميق وتموجات كثيفة"
         }
       }
     },
@@ -250,5 +251,5 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-08a"
+  "homeStoriesVersion": "2026-12-09a"
 }
