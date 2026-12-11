@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-09a",
+  "version": "2026-12-11a",
   "files": [
+    "beauty-news-2026-12-11.js",
     "beauty-news-2026-12-09.js",
     "beauty-news-2026-12-08.js",
     "beauty-news-2026-12-06.js",
@@ -77,68 +78,142 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
-    "pinterest-royalberry-beauty-trend-2027",
-    "jennifer-lopez-chrome-magnetic-manicure-2026",
-    "dior-dublin-irish-craft-fall-2027"
+    "met-gala-2027-simply-extraordinary",
+    "taylor-swift-braided-updo-academy-luncheon-2026",
+    "pinterest-royalberry-beauty-trend-2027"
   ],
   "latestStoryIds": [
-    "pinterest-royalberry-beauty-trend-2027",
-    "jennifer-lopez-chrome-magnetic-manicure-2026",
-    "dior-dublin-irish-craft-fall-2027"
+    "met-gala-2027-simply-extraordinary",
+    "taylor-swift-braided-updo-academy-luncheon-2026",
+    "pinterest-royalberry-beauty-trend-2027"
   ],
-  "latestLabel": "منتخب ۱۸ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۲۰ آذر ۱۴۰۵",
   "ticker": [
-    "پینترست (Pinterest) ترکیب بنفش و قرمز «رویال‌بری» را با رشد جست‌وجو در میکاپ و رنگ مو، یکی از مسیرهای زیبایی ۲۰۲۷ می‌داند",
-    "جنیفر لوپز (Jennifer Lopez) با مانیکور «کروم مغناطیسی» آینه صورتی را با خط نور کت‌آی ترکیب کرد",
-    "دیور (Dior) نخستین شوی خود در ایرلند را با تویید دانگال، توری ایرلندی و بازخوانی فرم کت–پیراهن برای پاییز ۲۰۲۷ برگزار کرد"
+    "مت‌گالا ۲۰۲۷ با کد پوشش «فوق‌العاده ساده» لباس‌ها و مواد روزمره را به نقطه آغاز طراحی خلاقانه تبدیل می‌کند",
+    "تیلور سویفت (Taylor Swift) موهای متوسطش را با بافت‌های حلقه‌ای و سنجاق‌های کوچک گل به شینیونی جمع‌وجور تبدیل کرد",
+    "پینترست (Pinterest) ترکیب بنفش و قرمز «رویال‌بری» را با رشد جست‌وجو در میکاپ و رنگ مو، یکی از مسیرهای زیبایی ۲۰۲۷ می‌داند"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۱۸ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۱۸ آذر"
+    "date": "۲۰ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۲۰ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 9 December 2026",
+      "latestLabel": "Editor’s picks · 11 December 2026",
       "ticker": [
-        "Pinterest identifies purple-and-red Royalberry as a 2027 beauty direction, backed by rising searches in makeup and hair colour",
-        "Jennifer Lopez’s “chrome magnetic” manicure layers pink mirror shine with a moving cat-eye highlight",
-        "Dior staged its first Irish runway with Donegal tweed, Irish lace and a renewed coat-dress for Fall 2027"
+        "The 2027 Met Gala’s “Simply Extraordinary” dress code turns everyday clothes and materials into a starting point for inventive design",
+        "Taylor Swift turned medium-length hair into a compact updo with looped braids and tiny floral pins",
+        "Pinterest identifies purple-and-red Royalberry as a 2027 beauty direction, backed by rising searches in makeup and hair colour"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "9 December 2026",
-        "updated": "Updated 9 December"
+        "date": "11 December 2026",
+        "updated": "Updated 11 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 9 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 11 Aralık 2026",
       "ticker": [
-        "Pinterest, makyaj ve saç renginde yükselen aramalarla mor-kırmızı Royalberry’yi 2027 güzellik yönlerinden biri olarak gösteriyor",
-        "Jennifer Lopez’in “manyetik krom” manikürü pembe ayna parlaklığını hareketli kedi gözü ışığıyla birleştirdi",
-        "Dior, İrlanda’daki ilk defilesini Donegal tüvidi, İrlanda danteli ve yenilenen ceket-elbise formuyla 2027 Sonbaharı için gerçekleştirdi"
+        "2027 Met Gala’nın “Simply Extraordinary” kıyafet kodu gündelik giysi ve malzemeleri yaratıcı tasarımın çıkış noktasına taşıyor",
+        "Taylor Swift orta uzunluktaki saçını halkalı örgüler ve küçük çiçek tokalarıyla kompakt bir topuza dönüştürdü",
+        "Pinterest, makyaj ve saç renginde yükselen aramalarla mor-kırmızı Royalberry’yi 2027 güzellik yönlerinden biri olarak gösteriyor"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "9 Aralık 2026",
-        "updated": "Güncelleme: 9 Aralık"
+        "date": "11 Aralık 2026",
+        "updated": "Güncelleme: 11 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٩ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ١١ ديسمبر ٢٠٢٦",
       "ticker": [
-        "تضع Pinterest «رويال بيري» البنفسجي الأحمر ضمن اتجاهات جمال ٢٠٢٧ مع ارتفاع البحث عنه في المكياج ولون الشعر",
-        "يجمع مانيكير «الكروم المغناطيسي» لجنيفر لوبيز بريق المرآة الوردي مع خط ضوء متحرك بتأثير عين القطة",
-        "أقامت ديور أول عرض لها في أيرلندا بتويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان المتجددة لخريف ٢٠٢٧"
+        "يجعل رمز «Simply Extraordinary» لحفل Met Gala ٢٠٢٧ الملابس والمواد اليومية نقطة انطلاق للتصميم المبتكر",
+        "حوّلت تايلور سويفت شعرها المتوسط إلى تسريحة مرفوعة مدمجة بضفائر حلقية ودبابيس زهرية صغيرة",
+        "تضع Pinterest «رويال بيري» البنفسجي الأحمر ضمن اتجاهات جمال ٢٠٢٧ مع ارتفاع البحث عنه في المكياج ولون الشعر"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٩ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ٩ ديسمبر"
+        "date": "١١ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ١١ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "met-gala-2027-simply-extraordinary",
+      "category": "fashion global-event met-gala exhibition style",
+      "tag": "رویداد جهانی مد",
+      "title": "مت‌گالا ۲۰۲۷؛ «فوق‌العاده ساده» برای بازآفرینی لباس‌های روزمره",
+      "shortTitle": "مت‌گالا ۲۰۲۷؛ فوق‌العاده ساده",
+      "summary": "موزه متروپولیتن (The Metropolitan Museum of Art) میزبانان، تاریخ و کد پوشش مت‌گالا ۲۰۲۷ را اعلام کرد؛ رویدادی که تی‌شرت، جین و مواد روزمره را نقطه آغاز طراحی خلاقانه قرار می‌دهد.",
+      "date": "۱۹ آذر ۱۴۰۵",
+      "image": "img/beauty-news-met-gala-2027-extraordinary.jpg",
+      "alt": "مدل پوشیده در لباس سفید بلند با بالاتنه تی‌شرتی از مجموعه بهار ۲۰۲۴ وتما، یکی از آثار نمایشگاه مت‌گالا ۲۰۲۷",
+      "locales": {
+        "en": {
+          "tag": "Global fashion event",
+          "title": "The 2027 Met Gala sets a “Simply Extraordinary” dress code for everyday dress",
+          "shortTitle": "Met Gala 2027: Simply Extraordinary",
+          "summary": "The Metropolitan Museum of Art has announced the date, co-chairs and dress code for the 2027 Met Gala, placing T-shirts, jeans and ordinary materials at the starting point of creative fashion.",
+          "date": "10 December 2026",
+          "alt": "Model fully covered in a long white T-shirt gown from Vetements spring 2024, one of the works featured in the 2027 Costume Institute exhibition"
+        },
+        "tr": {
+          "tag": "Küresel moda etkinliği",
+          "title": "2027 Met Gala, gündelik giyim için “Simply Extraordinary” kıyafet kodunu belirledi",
+          "shortTitle": "Met Gala 2027: Simply Extraordinary",
+          "summary": "Metropolitan Sanat Müzesi, 2027 Met Gala’nın tarihini, eş başkanlarını ve kıyafet kodunu açıkladı; tişörtler, jeanler ve gündelik malzemeler yaratıcı modanın çıkış noktasına yerleşiyor.",
+          "date": "10 Aralık 2026",
+          "alt": "2027 Costume Institute sergisinde yer alacak Vetements 2024 İlkbahar koleksiyonundan uzun beyaz tişört elbiseyle tamamen örtülü model"
+        },
+        "ar": {
+          "tag": "حدث أزياء عالمي",
+          "title": "حفل Met Gala لعام ٢٠٢٧ يضع رمز «Simply Extraordinary» للملابس اليومية",
+          "shortTitle": "Met Gala ٢٠٢٧: Simply Extraordinary",
+          "summary": "أعلن متحف المتروبوليتان للفنون موعد حفل Met Gala لعام ٢٠٢٧ ورؤساءه المشاركين ورمز أزيائه، واضعاً القمصان والجينز والمواد اليومية في نقطة انطلاق الموضة المبتكرة.",
+          "date": "١٠ ديسمبر ٢٠٢٦",
+          "alt": "عارضة مغطاة بالكامل بفستان أبيض طويل على هيئة قميص من مجموعة Vetements لربيع ٢٠٢٤ ضمن أعمال معرض Costume Institute لعام ٢٠٢٧"
+        }
+      }
+    },
+    {
+      "id": "taylor-swift-braided-updo-academy-luncheon-2026",
+      "category": "celebrity-beauty hair braids updo global-event",
+      "tag": "موی سلبریتی",
+      "title": "مدل موی بافته تیلور سویفت (Taylor Swift)؛ حلقه‌های ظریف کنار سر",
+      "shortTitle": "بافت حلقه‌ای تیلور سویفت",
+      "summary": "تیلور سویفت (Taylor Swift) در ناهار زنان آکادمی، موهای تا روی شانه‌اش را با بافت‌های حلقه‌ای و سنجاق‌های کوچک گل به یک شینیون جمع‌وجور تبدیل کرد.",
+      "date": "۱۷ آذر ۱۴۰۵",
+      "image": "img/beauty-news-taylor-swift-braided-updo-2026.jpg",
+      "alt": "نمای نزدیک تیلور سویفت با چتری پر و بافت‌های حلقه‌ای سنجاق‌شده در کنار و پشت سر",
+      "locales": {
+        "en": {
+          "tag": "Celebrity hair",
+          "title": "Taylor Swift’s looped braided updo turns shoulder-length hair into a compact chignon",
+          "shortTitle": "Taylor Swift’s looped braid updo",
+          "summary": "At the Academy Women’s Luncheon, Taylor Swift turned her collarbone-length hair into a compact updo with looped braids and tiny floral pins.",
+          "date": "8 December 2026",
+          "alt": "Close view of Taylor Swift with full bangs and looped braids pinned along the side and back of her head"
+        },
+        "tr": {
+          "tag": "Ünlü saçı",
+          "title": "Taylor Swift’in halkalı örgü topuzu omuz hizasındaki saçı kompakt bir şinyona dönüştürdü",
+          "shortTitle": "Taylor Swift’in halkalı örgü topuzu",
+          "summary": "Taylor Swift, Academy Women’s Luncheon’da köprücük kemiği hizasındaki saçını halkalı örgüler ve küçük çiçek tokalarıyla kompakt bir topuza dönüştürdü.",
+          "date": "8 Aralık 2026",
+          "alt": "Dolgun kakülleri ve başının yanıyla arkasına sabitlenmiş halkalı örgüleriyle Taylor Swift’in yakın görünümü"
+        },
+        "ar": {
+          "tag": "شعر النجمات",
+          "title": "تسريحة تايلور سويفت المجدولة تحوّل الشعر المتوسط إلى شينيون مدمج",
+          "shortTitle": "ضفائر تايلور سويفت الحلقية",
+          "summary": "حوّلت تايلور سويفت شعرها بطول عظمة الترقوة في غداء نساء الأكاديمية إلى تسريحة مرفوعة مدمجة بضفائر حلقية ودبابيس زهرية صغيرة.",
+          "date": "٨ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لتايلور سويفت بغرة كثيفة وضفائر حلقية مثبتة على جانب الرأس وخلفه"
+        }
+      }
+    },
     {
       "id": "pinterest-royalberry-beauty-trend-2027",
       "category": "beauty-trend makeup hair-color color-trend pinterest 2027",
@@ -175,81 +250,7 @@
           "alt": "لقطة قريبة لمكياج رويال بيري بخط عين بنفسجي وشفاه حمراء وأظافر لوزية بنفسجية حمراء"
         }
       }
-    },
-    {
-      "id": "jennifer-lopez-chrome-magnetic-manicure-2026",
-      "category": "celebrity nails manicure chrome cat-eye holiday-trend",
-      "tag": "مانیکور سلبریتی",
-      "title": "مانیکور «کروم مغناطیسی» جنیفر لوپز (Jennifer Lopez)؛ آینه و کت‌آی در یک قاب",
-      "shortTitle": "کروم مغناطیسی جنیفر لوپز",
-      "summary": "جنیفر لوپز (Jennifer Lopez) برای اجرای ابوظبی، مانیکوری بادامی با پایه کروم صورتی و درخشش مغناطیسی انتخاب کرد؛ ترکیبی که تام باچیک آن را «کروم مغناطیسی» نامیده است.",
-      "date": "۱۶ آذر ۱۴۰۵",
-      "image": "img/beauty-news-jennifer-lopez-chrome-magnetic-2026.jpg",
-      "alt": "نمای نزدیک دست جنیفر لوپز با ناخن‌های بادامی بلند، کروم صورتی آینه‌ای و خط درخشش مغناطیسی",
-      "locales": {
-        "en": {
-          "tag": "Celebrity manicure",
-          "title": "Jennifer Lopez’s “chrome magnetic” manicure layers mirror shine with cat-eye light",
-          "shortTitle": "Jennifer Lopez’s chrome magnetic nails",
-          "summary": "Jennifer Lopez chose almond nails with a pink mirror-chrome base and magnetic shimmer for her Abu Dhabi performance, a hybrid Tom Bachik calls “chrome magnetic.”",
-          "date": "7 December 2026",
-          "alt": "Close view of Jennifer Lopez’s hand with long almond nails, pink mirror chrome and a magnetic line of light"
-        },
-        "tr": {
-          "tag": "Ünlü manikürü",
-          "title": "Jennifer Lopez’in “manyetik krom” manikürü ayna parlaklığını kedi gözü ışığıyla buluşturdu",
-          "shortTitle": "Jennifer Lopez’in manyetik krom tırnakları",
-          "summary": "Jennifer Lopez, Abu Dabi performansı için pembe ayna krom tabanlı ve manyetik ışıltılı badem tırnaklar seçti; Tom Bachik bu birleşime “manyetik krom” adını verdi.",
-          "date": "7 Aralık 2026",
-          "alt": "Jennifer Lopez’in uzun badem tırnaklı elinin pembe ayna krom ve manyetik ışık çizgisiyle yakın görünümü"
-        },
-        "ar": {
-          "tag": "مانيكير النجمات",
-          "title": "مانيكير «الكروم المغناطيسي» لجنيفر لوبيز يجمع بريق المرآة وضوء عين القطة",
-          "shortTitle": "أظافر جنيفر لوبيز بالكروم المغناطيسي",
-          "summary": "اختارت جنيفر لوبيز أظافر لوزية بقاعدة كروم وردية مرآوية ولمعان مغناطيسي لحفلها في أبوظبي، في تركيبة سمّاها توم باشيك «الكروم المغناطيسي».",
-          "date": "٧ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة ليد جنيفر لوبيز بأظافر لوزية طويلة وكروم وردي مرآوي وخط ضوء مغناطيسي"
-        }
-      }
-    },
-    {
-      "id": "dior-dublin-irish-craft-fall-2027",
-      "category": "fashion runway global-event dior irish-craft",
-      "tag": "رویداد جهانی و استایل",
-      "title": "نخستین شوی دیور (Dior) در ایرلند؛ صنایع‌دستی ایرلندی روی صحنه پاییز ۲۰۲۷",
-      "shortTitle": "دیور پاییز ۲۰۲۷ در دوبلین",
-      "summary": "دیور (Dior) مجموعه پاییز ۲۰۲۷ را در کتابخانه قدیمی ترینیتی دوبلین به نمایش گذاشت؛ رویدادی که تویید دانگال، توری ایرلندی و فرم کت–پیراهن را به زبان تازه جاناتان اندرسون پیوند زد.",
-      "date": "۱۳ آذر ۱۴۰۵",
-      "image": "img/beauty-news-dior-dublin-fall-2027.jpg",
-      "alt": "مدل مرد با پیراهن خاکستری بلند و کراوات روی صحنه شوی دیور در میان تندیس‌های کتابخانه قدیمی ترینیتی دوبلین",
-      "locales": {
-        "en": {
-          "tag": "Global event and style",
-          "title": "Dior’s first Irish runway puts local craft at the heart of Fall 2027",
-          "shortTitle": "Dior Fall 2027 in Dublin",
-          "summary": "Dior presented its Fall 2027 collection in Trinity College Dublin’s Old Library, linking Donegal tweed, Irish lace and the coat-dress to Jonathan Anderson’s evolving house vocabulary.",
-          "date": "4 December 2026",
-          "alt": "Male model in a long grey shirt and tie on the Dior runway among marble busts in Trinity College Dublin’s Old Library"
-        },
-        "tr": {
-          "tag": "Küresel etkinlik ve stil",
-          "title": "Dior’un İrlanda’daki ilk defilesi yerel zanaatı 2027 Sonbaharının merkezine taşıdı",
-          "shortTitle": "Dior 2027 Sonbaharı Dublin’de",
-          "summary": "Dior, 2027 Sonbahar koleksiyonunu Trinity College Dublin’in Eski Kütüphanesi’nde sundu; Donegal tüvidi, İrlanda danteli ve ceket-elbise formu Jonathan Anderson’ın gelişen moda evi diliyle buluştu.",
-          "date": "4 Aralık 2026",
-          "alt": "Trinity College Dublin Eski Kütüphanesi’ndeki Dior podyumunda mermer büstler arasında uzun gri gömlek ve kravat giyen erkek model"
-        },
-        "ar": {
-          "tag": "حدث عالمي وأناقة",
-          "title": "أول عرض لديور في أيرلندا يضع الحرف المحلية في قلب خريف ٢٠٢٧",
-          "shortTitle": "ديور خريف ٢٠٢٧ في دبلن",
-          "summary": "قدّمت ديور مجموعة خريف ٢٠٢٧ في المكتبة القديمة بكلية ترينيتي في دبلن، جامعةً بين تويد دونيغال والدانتيل الأيرلندي وصيغة المعطف–الفستان ولغة جوناثان أندرسون المتطورة للدار.",
-          "date": "٤ ديسمبر ٢٠٢٦",
-          "alt": "عارض يرتدي قميصاً رمادياً طويلاً وربطة عنق على منصة ديور بين التماثيل الرخامية في مكتبة ترينيتي القديمة بدبلن"
-        }
-      }
     }
   ],
-  "homeStoriesVersion": "2026-12-09a"
+  "homeStoriesVersion": "2026-12-11a"
 }
