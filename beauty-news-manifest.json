@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-13a",
+  "version": "2026-12-16a",
   "files": [
+    "beauty-news-2026-12-16.js",
     "beauty-news-2026-12-13.js",
     "beauty-news-2026-12-11.js",
     "beauty-news-2026-12-09.js",
@@ -79,102 +80,102 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
-    "bella-hadid-chocolate-suede-brunette-2026",
+    "olandria-avengers-doomsday-beauty-2026",
     "met-gala-2027-simply-extraordinary",
     "pinterest-royalberry-beauty-trend-2027"
   ],
   "latestStoryIds": [
-    "bella-hadid-chocolate-suede-brunette-2026",
+    "olandria-avengers-doomsday-beauty-2026",
     "met-gala-2027-simply-extraordinary",
     "pinterest-royalberry-beauty-trend-2027"
   ],
-  "latestLabel": "منتخب ۲۲ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۲۵ آذر ۱۴۰۵",
   "ticker": [
-    "بلا حدید (Bella Hadid) با «قهوه‌ای جیر شکلاتی» به رنگ تیره برگشت؛ ترکیبی چندبعدی از عمق شکلاتی و رشته‌های روشن",
+    "اولاندریا کارتن (Olandria Carthen) در افتتاحیه «Avengers: Doomsday» موهای پلاتینی، ابروهای روشن و ناخن‌های مشکی را در یک ظاهر روایی هماهنگ کرد",
     "مت‌گالا ۲۰۲۷ با کد پوشش «فوق‌العاده ساده» لباس‌ها و مواد روزمره را به نقطه آغاز طراحی خلاقانه تبدیل می‌کند",
     "پینترست (Pinterest) ترکیب بنفش و قرمز «رویال‌بری» را یکی از مسیرهای زیبایی ۲۰۲۷ می‌داند"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۲۲ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۲۲ آذر"
+    "date": "۲۵ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۲۵ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 13 December 2026",
+      "latestLabel": "Editor’s picks · 16 December 2026",
       "ticker": [
-        "Bella Hadid has returned to brunette with “chocolate suede,” balancing rich brown depth and brighter pieces",
+        "Olandria Carthen paired platinum hair, bleached brows and black nails in a narrative beauty look for the Avengers: Doomsday premiere",
         "The 2027 Met Gala’s “Simply Extraordinary” dress code turns everyday clothes and materials into a starting point for inventive design",
         "Pinterest identifies purple-and-red Royalberry as a 2027 beauty direction"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "13 December 2026",
-        "updated": "Updated 13 December"
+        "date": "16 December 2026",
+        "updated": "Updated 16 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 13 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 16 Aralık 2026",
       "ticker": [
-        "Bella Hadid, zengin kahve derinliğiyle daha açık tutamları dengeleyen “çikolata süet” tonuyla esmere döndü",
+        "Olandria Carthen, Avengers: Doomsday galasında platin saç, açılmış kaşlar ve siyah tırnakları anlatılı bir güzellik görünümünde birleştirdi",
         "2027 Met Gala’nın “Simply Extraordinary” kıyafet kodu gündelik giysi ve malzemeleri yaratıcı tasarımın çıkış noktasına taşıyor",
         "Pinterest, mor-kırmızı Royalberry’yi 2027 güzellik yönlerinden biri olarak gösteriyor"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "13 Aralık 2026",
-        "updated": "Güncelleme: 13 Aralık"
+        "date": "16 Aralık 2026",
+        "updated": "Güncelleme: 16 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ١٣ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ١٦ ديسمبر ٢٠٢٦",
       "ticker": [
-        "عادت بيلا حديد إلى البني بدرجة «الشوكولاتة المخملية» التي توازن العمق الغني مع خصل أكثر إشراقاً",
+        "جمعت أولاندريا كارثن الشعر البلاتيني والحاجبين الفاتحين والأظافر السوداء في إطلالة سردية لعرض Avengers: Doomsday",
         "يجعل رمز «Simply Extraordinary» لحفل Met Gala ٢٠٢٧ الملابس والمواد اليومية نقطة انطلاق للتصميم المبتكر",
         "تضع Pinterest «رويال بيري» البنفسجي الأحمر ضمن اتجاهات جمال ٢٠٢٧"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "١٣ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ١٣ ديسمبر"
+        "date": "١٦ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ١٦ ديسمبر"
       }
     }
   },
   "homeStories": [
     {
-      "id": "bella-hadid-chocolate-suede-brunette-2026",
-      "category": "celebrity-beauty hair-color brunette color-trend",
-      "tag": "رنگ موی سلبریتی",
-      "title": "«قهوه‌ای جیر شکلاتی» بلا حدید (Bella Hadid)؛ بازگشت به رنگ تیره با عمق متحرک",
-      "shortTitle": "قهوه‌ای جیر شکلاتی بلا حدید",
-      "summary": "بلا حدید (Bella Hadid) پس از دوره‌ای بلوند، با رنگ قهوه‌ای چندبعدی تازه‌ای دیده شد که میان شکلاتی گرم، لولایت‌های عمیق و رشته‌های روشن تعادل می‌سازد.",
-      "date": "۲۱ آذر ۱۴۰۵",
-      "image": "img/beauty-news/bella-hadid-chocolate-suede-brunette-2026.webp",
-      "alt": "نمای نزدیک بلا حدید با موهای بلند قهوه‌ای جیر شکلاتی و بازتاب‌های روشن میان ساقه‌ها",
+      "id": "olandria-avengers-doomsday-beauty-2026",
+      "category": "celebrity-beauty premiere hair nails makeup",
+      "tag": "زیبایی فرش قرمز",
+      "title": "موهای یخی و ناخن‌های مشکی اولاندریا کارتن (Olandria Carthen) در افتتاحیه «Avengers: Doomsday»",
+      "shortTitle": "موهای یخی و ناخن‌های مشکی اولاندریا",
+      "summary": "اولاندریا کارتن (Olandria Carthen) در افتتاحیه جهانی «Avengers: Doomsday» موهای پلاتینی صاف، ابروهای روشن و ناخن‌های مشکی کشیده را در یک ظاهر نمایشی هماهنگ کرد.",
+      "date": "۲۴ آذر ۱۴۰۵",
+      "image": "img/beauty-news/olandria-avengers-doomsday-beauty-2026.webp",
+      "alt": "نمای نزدیک اولاندریا کارتن با موهای صاف پلاتینی، ابروهای روشن، خط چشم مشکی و ناخن‌های بلند مشکی در دو سوی صورت",
       "locales": {
         "en": {
-          "tag": "Celebrity hair colour",
-          "title": "Bella Hadid returns to brunette with a dimensional “chocolate suede” shade",
-          "shortTitle": "Bella Hadid’s chocolate suede brunette",
-          "summary": "After a blonde chapter, Bella Hadid has returned with a multidimensional brunette that balances warm chocolate, deeper lowlights and brighter pieces.",
-          "date": "12 December 2026",
-          "alt": "Close view of Bella Hadid with long chocolate suede brunette hair and lighter reflections through the lengths"
+          "tag": "Red-carpet beauty",
+          "title": "Olandria Carthen pairs icy hair with black claw nails at the Avengers: Doomsday premiere",
+          "shortTitle": "Olandria’s icy hair and black nails",
+          "summary": "At the Avengers: Doomsday world premiere, Olandria Carthen coordinated pin-straight platinum hair, bleached brows and elongated black nails in one theatrical beauty story.",
+          "date": "15 December 2026",
+          "alt": "Close view of Olandria Carthen with straight platinum hair, bleached brows, black winged liner and long black nails framing her face"
         },
         "tr": {
-          "tag": "Ünlü saç rengi",
-          "title": "Bella Hadid, çok boyutlu “çikolata süet” tonuyla yeniden esmere döndü",
-          "shortTitle": "Bella Hadid’in çikolata süet kahvesi",
-          "summary": "Bella Hadid sarı saç döneminin ardından sıcak çikolata, derin gölgeler ve daha açık tutamları dengeleyen çok boyutlu bir kahveye döndü.",
-          "date": "12 Aralık 2026",
-          "alt": "Uzun çikolata süet kahvesi saçları ve boylarda daha açık yansımalarıyla Bella Hadid’in yakın görünümü"
+          "tag": "Kırmızı halı güzelliği",
+          "title": "Olandria Carthen, Avengers: Doomsday galasında buz sarısı saçları siyah pençe tırnaklarla buluşturdu",
+          "shortTitle": "Olandria’nın buz sarısı saçı ve siyah tırnakları",
+          "summary": "Olandria Carthen, Avengers: Doomsday dünya galasında dümdüz platin saç, açılmış kaşlar ve uzun siyah tırnakları teatral bir güzellik anlatısında birleştirdi.",
+          "date": "15 Aralık 2026",
+          "alt": "Düz platin saçları, açılmış kaşları, siyah kuyruklu eyelinerı ve yüzünü çerçeveleyen uzun siyah tırnaklarıyla Olandria Carthen’in yakın görünümü"
         },
         "ar": {
-          "tag": "لون شعر النجمات",
-          "title": "بيلا حديد تعود إلى البني بدرجة «الشوكولاتة المخملية» متعددة الأبعاد",
-          "shortTitle": "بني الشوكولاتة المخملية لبيلا حديد",
-          "summary": "عادت بيلا حديد بعد مرحلة الشعر الأشقر بدرجة بنية متعددة الأبعاد تجمع الشوكولاتة الدافئة والخصل الداكنة ولمسات أكثر إشراقاً.",
-          "date": "١٢ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لبيلا حديد بشعر بني طويل بدرجة الشوكولاتة المخملية وانعكاسات أفتح بين الخصل"
+          "tag": "جمال السجادة الحمراء",
+          "title": "أولاندريا كارثن تجمع الشعر البلاتيني والأظافر السوداء في عرض Avengers: Doomsday",
+          "shortTitle": "شعر أولاندريا البلاتيني وأظافرها السوداء",
+          "summary": "نسّقت أولاندريا كارثن في العرض العالمي الأول لفيلم Avengers: Doomsday شعراً بلاتينياً أملس وحاجبين فاتحين وأظافر سوداء طويلة ضمن إطلالة مسرحية واحدة.",
+          "date": "١٥ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لأولاندريا كارثن بشعر بلاتيني أملس وحاجبين فاتحين وخط عين أسود وأظافر سوداء طويلة تؤطر وجهها"
         }
       }
     },
@@ -253,5 +254,5 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-13a"
+  "homeStoriesVersion": "2026-12-16a"
 }
