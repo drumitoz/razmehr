@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-16a",
+  "version": "2026-12-17a",
   "files": [
+    "beauty-news-2026-12-17.js",
     "beauty-news-2026-12-16.js",
     "beauty-news-2026-12-13.js",
     "beauty-news-2026-12-11.js",
@@ -80,68 +81,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "makeup-trends-2027-soft-matte-color-accents",
     "olandria-avengers-doomsday-beauty-2026",
-    "met-gala-2027-simply-extraordinary",
-    "pinterest-royalberry-beauty-trend-2027"
+    "met-gala-2027-simply-extraordinary"
   ],
   "latestStoryIds": [
+    "makeup-trends-2027-soft-matte-color-accents",
     "olandria-avengers-doomsday-beauty-2026",
-    "met-gala-2027-simply-extraordinary",
-    "pinterest-royalberry-beauty-trend-2027"
+    "met-gala-2027-simply-extraordinary"
   ],
-  "latestLabel": "منتخب ۲۵ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۲۶ آذر ۱۴۰۵",
   "ticker": [
-    "اولاندریا کارتن (Olandria Carthen) در افتتاحیه «Avengers: Doomsday» موهای پلاتینی، ابروهای روشن و ناخن‌های مشکی را در یک ظاهر روایی هماهنگ کرد",
-    "مت‌گالا ۲۰۲۷ با کد پوشش «فوق‌العاده ساده» لباس‌ها و مواد روزمره را به نقطه آغاز طراحی خلاقانه تبدیل می‌کند",
-    "پینترست (Pinterest) ترکیب بنفش و قرمز «رویال‌بری» را یکی از مسیرهای زیبایی ۲۰۲۷ می‌داند"
+    "پیش‌بینی میکاپ ۲۰۲۷ بر پوست نرم نیمه‌مات، ابروی طبیعی و کاربرد حساب‌شده رنگ و متالیک تأکید دارد",
+    "اولاندریا کارتن (Olandria Carthen) در افتتاحیه «Avengers: Doomsday» موهای پلاتینی، ابروهای روشن و ناخن‌های مشکی را هماهنگ کرد",
+    "مت‌گالا ۲۰۲۷ با کد پوشش «فوق‌العاده ساده» لباس‌ها و مواد روزمره را نقطه آغاز طراحی خلاقانه قرار می‌دهد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۲۵ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۲۵ آذر"
+    "date": "۲۶ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۲۶ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 16 December 2026",
+      "latestLabel": "Editor’s picks · 17 December 2026",
       "ticker": [
-        "Olandria Carthen paired platinum hair, bleached brows and black nails in a narrative beauty look for the Avengers: Doomsday premiere",
-        "The 2027 Met Gala’s “Simply Extraordinary” dress code turns everyday clothes and materials into a starting point for inventive design",
-        "Pinterest identifies purple-and-red Royalberry as a 2027 beauty direction"
+        "The 2027 makeup forecast favours soft-matte skin, natural brows and a measured use of colour and metallic finishes",
+        "Olandria Carthen paired platinum hair, bleached brows and black nails for the Avengers: Doomsday premiere",
+        "The 2027 Met Gala’s “Simply Extraordinary” dress code turns everyday clothes and materials into a starting point for inventive design"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "16 December 2026",
-        "updated": "Updated 16 December"
+        "date": "17 December 2026",
+        "updated": "Updated 17 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 16 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 17 Aralık 2026",
       "ticker": [
-        "Olandria Carthen, Avengers: Doomsday galasında platin saç, açılmış kaşlar ve siyah tırnakları anlatılı bir güzellik görünümünde birleştirdi",
-        "2027 Met Gala’nın “Simply Extraordinary” kıyafet kodu gündelik giysi ve malzemeleri yaratıcı tasarımın çıkış noktasına taşıyor",
-        "Pinterest, mor-kırmızı Royalberry’yi 2027 güzellik yönlerinden biri olarak gösteriyor"
+        "2027 makyaj öngörüsü yumuşak mat teni, doğal kaşları, renk ve metalik bitişlerin ölçülü kullanımını öne çıkarıyor",
+        "Olandria Carthen, Avengers: Doomsday galasında platin saç, açılmış kaşlar ve siyah tırnakları bir araya getirdi",
+        "2027 Met Gala’nın “Simply Extraordinary” kıyafet kodu gündelik giysi ve malzemeleri yaratıcı tasarımın çıkış noktasına taşıyor"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "16 Aralık 2026",
-        "updated": "Güncelleme: 16 Aralık"
+        "date": "17 Aralık 2026",
+        "updated": "Güncelleme: 17 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ١٦ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ١٧ ديسمبر ٢٠٢٦",
       "ticker": [
-        "جمعت أولاندريا كارثن الشعر البلاتيني والحاجبين الفاتحين والأظافر السوداء في إطلالة سردية لعرض Avengers: Doomsday",
-        "يجعل رمز «Simply Extraordinary» لحفل Met Gala ٢٠٢٧ الملابس والمواد اليومية نقطة انطلاق للتصميم المبتكر",
-        "تضع Pinterest «رويال بيري» البنفسجي الأحمر ضمن اتجاهات جمال ٢٠٢٧"
+        "تفضل توقعات مكياج ٢٠٢٧ البشرة الناعمة شبه المطفأة والحواجب الطبيعية والاستخدام المحسوب للألوان واللمسات المعدنية",
+        "جمعت أولاندريا كارثن الشعر البلاتيني والحاجبين الفاتحين والأظافر السوداء في عرض Avengers: Doomsday",
+        "يجعل رمز «Simply Extraordinary» لحفل Met Gala ٢٠٢٧ الملابس والمواد اليومية نقطة انطلاق للتصميم المبتكر"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "١٦ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ١٦ ديسمبر"
+        "date": "١٧ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ١٧ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "makeup-trends-2027-soft-matte-color-accents",
+      "category": "beauty-trend makeup complexion eyes brows 2027",
+      "tag": "پیش‌بینی ترند میکاپ",
+      "title": "میکاپ ۲۰۲۷؛ پوست مخملی، ابروی طبیعی و رنگ‌های نقطه‌ای",
+      "shortTitle": "میکاپ ۲۰۲۷؛ مخملی و رنگی",
+      "summary": "پیش‌بینی تازه میکاپ ۲۰۲۷ از حرکت به‌سوی پوست نرم و نیمه‌مات، ابروهای طبیعی و کاربرد حساب‌شده رنگ و متالیک خبر می‌دهد.",
+      "date": "۲۵ آذر ۱۴۰۵",
+      "image": "img/beauty-news/makeup-trends-2027-soft-matte.webp",
+      "alt": "نمای نزدیک مدل با پوست نرم نیمه‌مات، ابروهای طبیعی، خط چشم ظریف و رژگونه آلویی",
+      "locales": {
+        "en": {
+          "tag": "Makeup trend forecast",
+          "title": "2027 makeup trends move toward soft-matte skin, natural brows and focused colour",
+          "shortTitle": "2027 makeup: soft matte and focused colour",
+          "summary": "A fresh 2027 makeup forecast points to soft, controlled complexions, natural brows and a measured use of colour and metallic finishes.",
+          "date": "16 December 2026",
+          "alt": "Close view of a model with soft-matte skin, natural brows, fine eyeliner and plum-toned blush"
+        },
+        "tr": {
+          "tag": "Makyaj trend öngörüsü",
+          "title": "2027 makyajı yumuşak mat tene, doğal kaşlara ve odaklı renge yöneliyor",
+          "shortTitle": "2027 makyajı: yumuşak mat ve odaklı renk",
+          "summary": "Yeni 2027 makyaj öngörüsü, yumuşak ve kontrollü bir teni, doğal kaşları, renk ile metalik bitişlerin ölçülü kullanımını öne çıkarıyor.",
+          "date": "16 Aralık 2026",
+          "alt": "Yumuşak mat teni, doğal kaşları, ince eyelinerı ve erik tonlu allığıyla bir modelin yakın görünümü"
+        },
+        "ar": {
+          "tag": "توقعات اتجاهات المكياج",
+          "title": "مكياج ٢٠٢٧ يتجه إلى بشرة ناعمة شبه مطفأة وحواجب طبيعية ولون مركز",
+          "shortTitle": "مكياج ٢٠٢٧: نعومة مطفأة ولون مركز",
+          "summary": "تشير توقعات جديدة لمكياج ٢٠٢٧ إلى بشرة ناعمة ومضبوطة وحواجب طبيعية واستخدام محسوب للألوان واللمسات المعدنية.",
+          "date": "١٦ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لعارضة ببشرة ناعمة شبه مطفأة وحاجبين طبيعيين وخط عين رفيع وأحمر خدود بلون البرقوق"
+        }
+      }
+    },
     {
       "id": "olandria-avengers-doomsday-beauty-2026",
       "category": "celebrity-beauty premiere hair nails makeup",
@@ -215,44 +253,7 @@
           "alt": "عارضة مغطاة بالكامل بفستان أبيض طويل على هيئة قميص من مجموعة Vetements لربيع ٢٠٢٤ ضمن أعمال معرض Costume Institute لعام ٢٠٢٧"
         }
       }
-    },
-    {
-      "id": "pinterest-royalberry-beauty-trend-2027",
-      "category": "beauty-trend makeup hair-color color-trend pinterest 2027",
-      "tag": "پیش‌بینی ترند زیبایی",
-      "title": "رویال‌بری (Royalberry)؛ بنفش و قرمز در پیش‌بینی زیبایی ۲۰۲۷ پینترست",
-      "shortTitle": "رویال‌بری؛ بنفش و قرمز ۲۰۲۷",
-      "summary": "پینترست (Pinterest) در گزارش ترندهای ۲۰۲۷، ترکیب بنفشِ عمیق و قرمزِ رسیده را «رویال‌بری» نامیده؛ جهتی که داده‌های جست‌وجوی این پلتفرم برای میکاپ و رنگ مو رو به رشد نشان می‌دهد.",
-      "date": "۱۷ آذر ۱۴۰۵",
-      "image": "img/beauty-news-pinterest-royalberry-2027.jpg",
-      "alt": "نمای نزدیک میکاپ رویال‌بری با خط چشم بنفش، لب قرمز و ناخن‌های بادامی بنفش–قرمز",
-      "locales": {
-        "en": {
-          "tag": "Beauty trend forecast",
-          "title": "Royalberry puts purple and red at the centre of Pinterest’s 2027 beauty forecast",
-          "shortTitle": "Royalberry purple and red for 2027",
-          "summary": "Pinterest’s 2027 trend report names the pairing of saturated purple and ripe red “Royalberry,” with platform search data pointing to growing interest in the combination across makeup and hair colour.",
-          "date": "8 December 2026",
-          "alt": "Close view of Royalberry makeup with purple winged liner, red lips and purple-red almond nails"
-        },
-        "tr": {
-          "tag": "Güzellik trend öngörüsü",
-          "title": "Royalberry, Pinterest’in 2027 güzellik öngörüsünde mor ile kırmızıyı merkeze taşıyor",
-          "shortTitle": "2027 için Royalberry moru ve kırmızısı",
-          "summary": "Pinterest’in 2027 trend raporu, doygun mor ile olgun kırmızı birlikteliğine “Royalberry” adını veriyor; platform arama verileri bu birleşime makyaj ve saç renginde ilginin arttığını gösteriyor.",
-          "date": "8 Aralık 2026",
-          "alt": "Mor kuyruklu eyeliner, kırmızı dudak ve mor-kırmızı badem tırnaklarla Royalberry makyajının yakın görünümü"
-        },
-        "ar": {
-          "tag": "توقعات اتجاهات الجمال",
-          "title": "«رويال بيري» يضع البنفسجي والأحمر في قلب توقعات Pinterest لجمال ٢٠٢٧",
-          "shortTitle": "بنفسجي وأحمر «رويال بيري» لعام ٢٠٢٧",
-          "summary": "يسمّي تقرير Pinterest لاتجاهات ٢٠٢٧ مزج البنفسجي المشبع والأحمر الناضج «رويال بيري»، فيما تشير بيانات البحث على المنصة إلى اهتمام متزايد به في المكياج ولون الشعر.",
-          "date": "٨ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لمكياج رويال بيري بخط عين بنفسجي وشفاه حمراء وأظافر لوزية بنفسجية حمراء"
-        }
-      }
     }
   ],
-  "homeStoriesVersion": "2026-12-16a"
+  "homeStoriesVersion": "2026-12-17a"
 }
