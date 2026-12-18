@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-17a",
+  "version": "2026-12-18a",
   "files": [
+    "beauty-news-2026-12-18.js",
     "beauty-news-2026-12-17.js",
     "beauty-news-2026-12-16.js",
     "beauty-news-2026-12-13.js",
@@ -81,68 +82,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "hailey-bieber-facial-acupuncture-2026",
     "makeup-trends-2027-soft-matte-color-accents",
-    "olandria-avengers-doomsday-beauty-2026",
     "met-gala-2027-simply-extraordinary"
   ],
   "latestStoryIds": [
+    "hailey-bieber-facial-acupuncture-2026",
     "makeup-trends-2027-soft-matte-color-accents",
-    "olandria-avengers-doomsday-beauty-2026",
     "met-gala-2027-simply-extraordinary"
   ],
-  "latestLabel": "منتخب ۲۶ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۲۷ آذر ۱۴۰۵",
   "ticker": [
+    "تصویر طب سوزنی صورت هیلی بیبر (Hailey Bieber) این روش را دوباره مطرح کرد؛ شواهد مستقیم جوان‌سازی هنوز محدود است",
     "پیش‌بینی میکاپ ۲۰۲۷ بر پوست نرم نیمه‌مات، ابروی طبیعی و کاربرد حساب‌شده رنگ و متالیک تأکید دارد",
-    "اولاندریا کارتن (Olandria Carthen) در افتتاحیه «Avengers: Doomsday» موهای پلاتینی، ابروهای روشن و ناخن‌های مشکی را هماهنگ کرد",
     "مت‌گالا ۲۰۲۷ با کد پوشش «فوق‌العاده ساده» لباس‌ها و مواد روزمره را نقطه آغاز طراحی خلاقانه قرار می‌دهد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۲۶ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۲۶ آذر"
+    "date": "۲۷ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۲۷ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 17 December 2026",
+      "latestLabel": "Editor’s picks · 18 December 2026",
       "ticker": [
+        "Hailey Bieber’s facial-acupuncture photo renewed attention on the practice, while direct rejuvenation evidence remains limited",
         "The 2027 makeup forecast favours soft-matte skin, natural brows and a measured use of colour and metallic finishes",
-        "Olandria Carthen paired platinum hair, bleached brows and black nails for the Avengers: Doomsday premiere",
         "The 2027 Met Gala’s “Simply Extraordinary” dress code turns everyday clothes and materials into a starting point for inventive design"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "17 December 2026",
-        "updated": "Updated 17 December"
+        "date": "18 December 2026",
+        "updated": "Updated 18 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 17 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 18 Aralık 2026",
       "ticker": [
+        "Hailey Bieber’ın yüz akupunkturu fotoğrafı yöntemi yeniden gündeme taşıdı; doğrudan gençleştirme kanıtı hâlâ sınırlı",
         "2027 makyaj öngörüsü yumuşak mat teni, doğal kaşları, renk ve metalik bitişlerin ölçülü kullanımını öne çıkarıyor",
-        "Olandria Carthen, Avengers: Doomsday galasında platin saç, açılmış kaşlar ve siyah tırnakları bir araya getirdi",
         "2027 Met Gala’nın “Simply Extraordinary” kıyafet kodu gündelik giysi ve malzemeleri yaratıcı tasarımın çıkış noktasına taşıyor"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "17 Aralık 2026",
-        "updated": "Güncelleme: 17 Aralık"
+        "date": "18 Aralık 2026",
+        "updated": "Güncelleme: 18 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ١٧ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ١٨ ديسمبر ٢٠٢٦",
       "ticker": [
+        "أعادت صورة هايلي بيبر أثناء وخز الوجه بالإبر الاهتمام بالممارسة فيما يبقى الدليل المباشر على التجديد محدوداً",
         "تفضل توقعات مكياج ٢٠٢٧ البشرة الناعمة شبه المطفأة والحواجب الطبيعية والاستخدام المحسوب للألوان واللمسات المعدنية",
-        "جمعت أولاندريا كارثن الشعر البلاتيني والحاجبين الفاتحين والأظافر السوداء في عرض Avengers: Doomsday",
         "يجعل رمز «Simply Extraordinary» لحفل Met Gala ٢٠٢٧ الملابس والمواد اليومية نقطة انطلاق للتصميم المبتكر"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "١٧ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ١٧ ديسمبر"
+        "date": "١٨ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ١٨ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "hailey-bieber-facial-acupuncture-2026",
+      "category": "celebrity-beauty skincare facial-acupuncture wellness evidence",
+      "tag": "زیبایی سلبریتی",
+      "title": "هیلی بیبر (Hailey Bieber) و طب سوزنی صورت؛ ترندی با شواهد زیبایی محدود",
+      "shortTitle": "طب سوزنی صورت هیلی بیبر",
+      "summary": "انتشار تصویر طب سوزنی صورت هیلی بیبر (Hailey Bieber) دوباره این روش را به مرکز توجه آورده؛ اما مرور علمی تازه می‌گوید شواهد مستقیم بازسازی کلاژن و الاستین هنوز کافی نیست.",
+      "date": "۲۶ آذر ۱۴۰۵",
+      "image": "img/beauty-news/hailey-bieber-facial-acupuncture-2026.webp",
+      "alt": "نمای نزدیک هیلی بیبر در حال طب سوزنی صورت با سوزن‌های ظریف روی پیشانی و کنار صورت",
+      "locales": {
+        "en": {
+          "tag": "Celebrity beauty",
+          "title": "Hailey Bieber puts facial acupuncture in focus—while cosmetic evidence remains limited",
+          "shortTitle": "Hailey Bieber’s facial acupuncture",
+          "summary": "Hailey Bieber’s facial-acupuncture photo has renewed attention on the practice, but a recent scientific review says direct evidence for rebuilding collagen or elastin remains insufficient.",
+          "date": "17 December 2026",
+          "alt": "Close view of Hailey Bieber during facial acupuncture, with fine needles placed across her forehead and beside her face"
+        },
+        "tr": {
+          "tag": "Ünlü güzelliği",
+          "title": "Hailey Bieber yüz akupunkturunu gündeme taşıdı; kozmetik kanıtlar hâlâ sınırlı",
+          "shortTitle": "Hailey Bieber’ın yüz akupunkturu",
+          "summary": "Hailey Bieber’ın yüz akupunkturu fotoğrafı yönteme ilgiyi yeniden artırdı; ancak yeni bir bilimsel derleme, kolajen ya da elastinin yeniden yapılanmasına ilişkin doğrudan kanıtın yetersiz olduğunu belirtiyor.",
+          "date": "17 Aralık 2026",
+          "alt": "Alnına ve yüzünün yanına ince iğneler yerleştirilmiş halde yüz akupunkturu yaptıran Hailey Bieber’ın yakın görünümü"
+        },
+        "ar": {
+          "tag": "جمال المشاهير",
+          "title": "هايلي بيبر تعيد الوخز بالإبر للوجه إلى الواجهة بينما تبقى الأدلة التجميلية محدودة",
+          "shortTitle": "وخز الوجه بالإبر لدى هايلي بيبر",
+          "summary": "أعادت صورة هايلي بيبر أثناء الوخز بالإبر للوجه الاهتمام بهذه الممارسة، لكن مراجعة علمية حديثة تقول إن الدليل المباشر على إعادة بناء الكولاجين أو الإيلاستين ما زال غير كافٍ.",
+          "date": "١٧ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لهايلي بيبر أثناء الوخز بالإبر للوجه مع إبر رفيعة موزعة على الجبهة وجانب الوجه"
+        }
+      }
+    },
     {
       "id": "makeup-trends-2027-soft-matte-color-accents",
       "category": "beauty-trend makeup complexion eyes brows 2027",
@@ -177,43 +215,6 @@
           "summary": "تشير توقعات جديدة لمكياج ٢٠٢٧ إلى بشرة ناعمة ومضبوطة وحواجب طبيعية واستخدام محسوب للألوان واللمسات المعدنية.",
           "date": "١٦ ديسمبر ٢٠٢٦",
           "alt": "لقطة قريبة لعارضة ببشرة ناعمة شبه مطفأة وحاجبين طبيعيين وخط عين رفيع وأحمر خدود بلون البرقوق"
-        }
-      }
-    },
-    {
-      "id": "olandria-avengers-doomsday-beauty-2026",
-      "category": "celebrity-beauty premiere hair nails makeup",
-      "tag": "زیبایی فرش قرمز",
-      "title": "موهای یخی و ناخن‌های مشکی اولاندریا کارتن (Olandria Carthen) در افتتاحیه «Avengers: Doomsday»",
-      "shortTitle": "موهای یخی و ناخن‌های مشکی اولاندریا",
-      "summary": "اولاندریا کارتن (Olandria Carthen) در افتتاحیه جهانی «Avengers: Doomsday» موهای پلاتینی صاف، ابروهای روشن و ناخن‌های مشکی کشیده را در یک ظاهر نمایشی هماهنگ کرد.",
-      "date": "۲۴ آذر ۱۴۰۵",
-      "image": "img/beauty-news/olandria-avengers-doomsday-beauty-2026.webp",
-      "alt": "نمای نزدیک اولاندریا کارتن با موهای صاف پلاتینی، ابروهای روشن، خط چشم مشکی و ناخن‌های بلند مشکی در دو سوی صورت",
-      "locales": {
-        "en": {
-          "tag": "Red-carpet beauty",
-          "title": "Olandria Carthen pairs icy hair with black claw nails at the Avengers: Doomsday premiere",
-          "shortTitle": "Olandria’s icy hair and black nails",
-          "summary": "At the Avengers: Doomsday world premiere, Olandria Carthen coordinated pin-straight platinum hair, bleached brows and elongated black nails in one theatrical beauty story.",
-          "date": "15 December 2026",
-          "alt": "Close view of Olandria Carthen with straight platinum hair, bleached brows, black winged liner and long black nails framing her face"
-        },
-        "tr": {
-          "tag": "Kırmızı halı güzelliği",
-          "title": "Olandria Carthen, Avengers: Doomsday galasında buz sarısı saçları siyah pençe tırnaklarla buluşturdu",
-          "shortTitle": "Olandria’nın buz sarısı saçı ve siyah tırnakları",
-          "summary": "Olandria Carthen, Avengers: Doomsday dünya galasında dümdüz platin saç, açılmış kaşlar ve uzun siyah tırnakları teatral bir güzellik anlatısında birleştirdi.",
-          "date": "15 Aralık 2026",
-          "alt": "Düz platin saçları, açılmış kaşları, siyah kuyruklu eyelinerı ve yüzünü çerçeveleyen uzun siyah tırnaklarıyla Olandria Carthen’in yakın görünümü"
-        },
-        "ar": {
-          "tag": "جمال السجادة الحمراء",
-          "title": "أولاندريا كارثن تجمع الشعر البلاتيني والأظافر السوداء في عرض Avengers: Doomsday",
-          "shortTitle": "شعر أولاندريا البلاتيني وأظافرها السوداء",
-          "summary": "نسّقت أولاندريا كارثن في العرض العالمي الأول لفيلم Avengers: Doomsday شعراً بلاتينياً أملس وحاجبين فاتحين وأظافر سوداء طويلة ضمن إطلالة مسرحية واحدة.",
-          "date": "١٥ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لأولاندريا كارثن بشعر بلاتيني أملس وحاجبين فاتحين وخط عين أسود وأظافر سوداء طويلة تؤطر وجهها"
         }
       }
     },
@@ -255,5 +256,5 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-17a"
+  "homeStoriesVersion": "2026-12-18a"
 }
