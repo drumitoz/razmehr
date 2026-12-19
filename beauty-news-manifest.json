@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-18a",
+  "version": "2026-12-19a",
   "files": [
+    "beauty-news-2026-12-19.js",
     "beauty-news-2026-12-18.js",
     "beauty-news-2026-12-17.js",
     "beauty-news-2026-12-16.js",
@@ -82,68 +83,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "pg-drmtlgy-acquisition-2026",
     "hailey-bieber-facial-acupuncture-2026",
-    "makeup-trends-2027-soft-matte-color-accents",
     "met-gala-2027-simply-extraordinary"
   ],
   "latestStoryIds": [
+    "pg-drmtlgy-acquisition-2026",
     "hailey-bieber-facial-acupuncture-2026",
-    "makeup-trends-2027-soft-matte-color-accents",
     "met-gala-2027-simply-extraordinary"
   ],
-  "latestLabel": "منتخب ۲۷ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۲۸ آذر ۱۴۰۵",
   "ticker": [
-    "تصویر طب سوزنی صورت هیلی بیبر (Hailey Bieber) این روش را دوباره مطرح کرد؛ شواهد مستقیم جوان‌سازی هنوز محدود است",
-    "پیش‌بینی میکاپ ۲۰۲۷ بر پوست نرم نیمه‌مات، ابروی طبیعی و کاربرد حساب‌شده رنگ و متالیک تأکید دارد",
+    "پی‌اندجی (P&G) قصد خرید دی‌آر‌ام‌تی‌ال‌جی (DRMTLGY) را دارد؛ تکمیل معامله هنوز به تأییدهای نظارتی وابسته است",
+    "تصویر طب سوزنی صورت هیلی بیبر (Hailey Bieber) این روش را دوباره مطرح کرد؛ شواهد مستقیم جوان‌سازی همچنان محدود است",
     "مت‌گالا ۲۰۲۷ با کد پوشش «فوق‌العاده ساده» لباس‌ها و مواد روزمره را نقطه آغاز طراحی خلاقانه قرار می‌دهد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۲۷ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۲۷ آذر"
+    "date": "۲۸ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۲۸ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 18 December 2026",
+      "latestLabel": "Editor’s picks · 19 December 2026",
       "ticker": [
+        "P&G plans to acquire DRMTLGY, with completion still subject to customary conditions and regulatory approval",
         "Hailey Bieber’s facial-acupuncture photo renewed attention on the practice, while direct rejuvenation evidence remains limited",
-        "The 2027 makeup forecast favours soft-matte skin, natural brows and a measured use of colour and metallic finishes",
         "The 2027 Met Gala’s “Simply Extraordinary” dress code turns everyday clothes and materials into a starting point for inventive design"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "18 December 2026",
-        "updated": "Updated 18 December"
+        "date": "19 December 2026",
+        "updated": "Updated 19 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 18 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 19 Aralık 2026",
       "ticker": [
+        "P&G, DRMTLGY’yi satın almayı planlıyor; işlemin tamamlanması olağan koşullara ve düzenleyici onaylara bağlı",
         "Hailey Bieber’ın yüz akupunkturu fotoğrafı yöntemi yeniden gündeme taşıdı; doğrudan gençleştirme kanıtı hâlâ sınırlı",
-        "2027 makyaj öngörüsü yumuşak mat teni, doğal kaşları, renk ve metalik bitişlerin ölçülü kullanımını öne çıkarıyor",
         "2027 Met Gala’nın “Simply Extraordinary” kıyafet kodu gündelik giysi ve malzemeleri yaratıcı tasarımın çıkış noktasına taşıyor"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "18 Aralık 2026",
-        "updated": "Güncelleme: 18 Aralık"
+        "date": "19 Aralık 2026",
+        "updated": "Güncelleme: 19 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ١٨ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ١٩ ديسمبر ٢٠٢٦",
       "ticker": [
+        "تعتزم P&G شراء DRMTLGY، فيما يبقى إتمام الصفقة خاضعاً للشروط المعتادة والموافقات التنظيمية",
         "أعادت صورة هايلي بيبر أثناء وخز الوجه بالإبر الاهتمام بالممارسة فيما يبقى الدليل المباشر على التجديد محدوداً",
-        "تفضل توقعات مكياج ٢٠٢٧ البشرة الناعمة شبه المطفأة والحواجب الطبيعية والاستخدام المحسوب للألوان واللمسات المعدنية",
         "يجعل رمز «Simply Extraordinary» لحفل Met Gala ٢٠٢٧ الملابس والمواد اليومية نقطة انطلاق للتصميم المبتكر"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "١٨ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ١٨ ديسمبر"
+        "date": "١٩ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ١٩ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "pg-drmtlgy-acquisition-2026",
+      "category": "beauty-business skincare dermocosmetics acquisition industry-trend",
+      "tag": "کسب‌وکار زیبایی",
+      "title": "پی‌اندجی (P&G) در مسیر خرید دی‌آر‌ام‌تی‌ال‌جی (DRMTLGY)",
+      "shortTitle": "خرید دی‌آر‌ام‌تی‌ال‌جی توسط پی‌اندجی",
+      "summary": "پی‌اندجی (P&G) قصد دارد برند پوست‌مراقبتی دی‌آر‌ام‌تی‌ال‌جی (DRMTLGY) را به سبد زیبایی خود اضافه کند؛ معامله‌ای که هنوز به تأییدهای معمول و نظارتی وابسته است.",
+      "date": "۲۵ آذر ۱۴۰۵",
+      "image": "img/beauty-news/pg-drmtlgy-acquisition-2026.webp",
+      "alt": "سه محصول پوست‌مراقبتی دی‌آر‌ام‌تی‌ال‌جی شامل سرم، مرطوب‌کننده رنگی ضدآفتاب و کرم شب در میان ظروف آزمایشگاهی",
+      "locales": {
+        "en": {
+          "tag": "Beauty business",
+          "title": "P&G moves to acquire DRMTLGY as derm-backed skin care draws bigger investment",
+          "shortTitle": "P&G’s proposed DRMTLGY acquisition",
+          "summary": "P&G plans to add skin-care brand DRMTLGY to its beauty portfolio in a transaction that remains subject to customary closing conditions and regulatory approval.",
+          "date": "16 December 2026",
+          "alt": "Three DRMTLGY skin-care products—a serum, tinted SPF moisturiser and night cream—arranged among laboratory glassware"
+        },
+        "tr": {
+          "tag": "Güzellik sektörü",
+          "title": "P&G, dermatoloji odaklı cilt bakımına yatırım artarken DRMTLGY’yi satın almaya hazırlanıyor",
+          "shortTitle": "P&G’nin DRMTLGY satın alma planı",
+          "summary": "P&G, cilt bakım markası DRMTLGY’yi güzellik portföyüne katmayı planlıyor; işlem olağan kapanış koşulları ve düzenleyici onaylara bağlı.",
+          "date": "16 Aralık 2026",
+          "alt": "Laboratuvar camlarının arasında sergilenen DRMTLGY serum, renkli SPF nemlendirici ve gece kremi"
+        },
+        "ar": {
+          "tag": "أعمال الجمال",
+          "title": "P&G تتجه إلى شراء DRMTLGY مع تصاعد الاستثمار في العناية الجلدية المدعومة بالخبرة الطبية",
+          "shortTitle": "خطة P&G لشراء DRMTLGY",
+          "summary": "تعتزم P&G إضافة علامة DRMTLGY للعناية بالبشرة إلى محفظة الجمال، في صفقة ما زالت خاضعة لشروط الإغلاق المعتادة والموافقات التنظيمية.",
+          "date": "١٦ ديسمبر ٢٠٢٦",
+          "alt": "ثلاثة منتجات للعناية بالبشرة من DRMTLGY تشمل مصلاً ومرطباً ملوناً بعامل حماية وكريم ليل بين أدوات زجاجية مخبرية"
+        }
+      }
+    },
     {
       "id": "hailey-bieber-facial-acupuncture-2026",
       "category": "celebrity-beauty skincare facial-acupuncture wellness evidence",
@@ -178,43 +216,6 @@
           "summary": "أعادت صورة هايلي بيبر أثناء الوخز بالإبر للوجه الاهتمام بهذه الممارسة، لكن مراجعة علمية حديثة تقول إن الدليل المباشر على إعادة بناء الكولاجين أو الإيلاستين ما زال غير كافٍ.",
           "date": "١٧ ديسمبر ٢٠٢٦",
           "alt": "لقطة قريبة لهايلي بيبر أثناء الوخز بالإبر للوجه مع إبر رفيعة موزعة على الجبهة وجانب الوجه"
-        }
-      }
-    },
-    {
-      "id": "makeup-trends-2027-soft-matte-color-accents",
-      "category": "beauty-trend makeup complexion eyes brows 2027",
-      "tag": "پیش‌بینی ترند میکاپ",
-      "title": "میکاپ ۲۰۲۷؛ پوست مخملی، ابروی طبیعی و رنگ‌های نقطه‌ای",
-      "shortTitle": "میکاپ ۲۰۲۷؛ مخملی و رنگی",
-      "summary": "پیش‌بینی تازه میکاپ ۲۰۲۷ از حرکت به‌سوی پوست نرم و نیمه‌مات، ابروهای طبیعی و کاربرد حساب‌شده رنگ و متالیک خبر می‌دهد.",
-      "date": "۲۵ آذر ۱۴۰۵",
-      "image": "img/beauty-news/makeup-trends-2027-soft-matte.webp",
-      "alt": "نمای نزدیک مدل با پوست نرم نیمه‌مات، ابروهای طبیعی، خط چشم ظریف و رژگونه آلویی",
-      "locales": {
-        "en": {
-          "tag": "Makeup trend forecast",
-          "title": "2027 makeup trends move toward soft-matte skin, natural brows and focused colour",
-          "shortTitle": "2027 makeup: soft matte and focused colour",
-          "summary": "A fresh 2027 makeup forecast points to soft, controlled complexions, natural brows and a measured use of colour and metallic finishes.",
-          "date": "16 December 2026",
-          "alt": "Close view of a model with soft-matte skin, natural brows, fine eyeliner and plum-toned blush"
-        },
-        "tr": {
-          "tag": "Makyaj trend öngörüsü",
-          "title": "2027 makyajı yumuşak mat tene, doğal kaşlara ve odaklı renge yöneliyor",
-          "shortTitle": "2027 makyajı: yumuşak mat ve odaklı renk",
-          "summary": "Yeni 2027 makyaj öngörüsü, yumuşak ve kontrollü bir teni, doğal kaşları, renk ile metalik bitişlerin ölçülü kullanımını öne çıkarıyor.",
-          "date": "16 Aralık 2026",
-          "alt": "Yumuşak mat teni, doğal kaşları, ince eyelinerı ve erik tonlu allığıyla bir modelin yakın görünümü"
-        },
-        "ar": {
-          "tag": "توقعات اتجاهات المكياج",
-          "title": "مكياج ٢٠٢٧ يتجه إلى بشرة ناعمة شبه مطفأة وحواجب طبيعية ولون مركز",
-          "shortTitle": "مكياج ٢٠٢٧: نعومة مطفأة ولون مركز",
-          "summary": "تشير توقعات جديدة لمكياج ٢٠٢٧ إلى بشرة ناعمة ومضبوطة وحواجب طبيعية واستخدام محسوب للألوان واللمسات المعدنية.",
-          "date": "١٦ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لعارضة ببشرة ناعمة شبه مطفأة وحاجبين طبيعيين وخط عين رفيع وأحمر خدود بلون البرقوق"
         }
       }
     },
@@ -256,5 +257,5 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-18a"
+  "homeStoriesVersion": "2026-12-19a"
 }
