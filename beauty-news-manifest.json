@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-19a",
+  "version": "2026-12-20a",
   "files": [
+    "beauty-news-2026-12-20.js",
     "beauty-news-2026-12-19.js",
     "beauty-news-2026-12-18.js",
     "beauty-news-2026-12-17.js",
@@ -83,68 +84,105 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
+    "kylie-jenner-lob-haircut-2026",
     "pg-drmtlgy-acquisition-2026",
-    "hailey-bieber-facial-acupuncture-2026",
     "met-gala-2027-simply-extraordinary"
   ],
   "latestStoryIds": [
+    "kylie-jenner-lob-haircut-2026",
     "pg-drmtlgy-acquisition-2026",
-    "hailey-bieber-facial-acupuncture-2026",
     "met-gala-2027-simply-extraordinary"
   ],
-  "latestLabel": "منتخب ۲۸ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۲۹ آذر ۱۴۰۵",
   "ticker": [
+    "کایلی جنر (Kylie Jenner) موهای قهوه‌ای خود را به یک لوب صاف نزدیک شانه کوتاه کرد",
     "پی‌اندجی (P&G) قصد خرید دی‌آر‌ام‌تی‌ال‌جی (DRMTLGY) را دارد؛ تکمیل معامله هنوز به تأییدهای نظارتی وابسته است",
-    "تصویر طب سوزنی صورت هیلی بیبر (Hailey Bieber) این روش را دوباره مطرح کرد؛ شواهد مستقیم جوان‌سازی همچنان محدود است",
     "مت‌گالا ۲۰۲۷ با کد پوشش «فوق‌العاده ساده» لباس‌ها و مواد روزمره را نقطه آغاز طراحی خلاقانه قرار می‌دهد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۲۸ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۲۸ آذر"
+    "date": "۲۹ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۲۹ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 19 December 2026",
+      "latestLabel": "Editor’s picks · 20 December 2026",
       "ticker": [
+        "Kylie Jenner has cut her brunette hair into a sleek, shoulder-skimming lob",
         "P&G plans to acquire DRMTLGY, with completion still subject to customary conditions and regulatory approval",
-        "Hailey Bieber’s facial-acupuncture photo renewed attention on the practice, while direct rejuvenation evidence remains limited",
         "The 2027 Met Gala’s “Simply Extraordinary” dress code turns everyday clothes and materials into a starting point for inventive design"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "19 December 2026",
-        "updated": "Updated 19 December"
+        "date": "20 December 2026",
+        "updated": "Updated 20 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 19 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 20 Aralık 2026",
       "ticker": [
+        "Kylie Jenner kahverengi saçlarını omuzlara yaklaşan düz bir loba kestirdi",
         "P&G, DRMTLGY’yi satın almayı planlıyor; işlemin tamamlanması olağan koşullara ve düzenleyici onaylara bağlı",
-        "Hailey Bieber’ın yüz akupunkturu fotoğrafı yöntemi yeniden gündeme taşıdı; doğrudan gençleştirme kanıtı hâlâ sınırlı",
         "2027 Met Gala’nın “Simply Extraordinary” kıyafet kodu gündelik giysi ve malzemeleri yaratıcı tasarımın çıkış noktasına taşıyor"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "19 Aralık 2026",
-        "updated": "Güncelleme: 19 Aralık"
+        "date": "20 Aralık 2026",
+        "updated": "Güncelleme: 20 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ١٩ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٢٠ ديسمبر ٢٠٢٦",
       "ticker": [
+        "قصّت كايلي جينر شعرها البني على هيئة لوب أملس يلامس الكتفين",
         "تعتزم P&G شراء DRMTLGY، فيما يبقى إتمام الصفقة خاضعاً للشروط المعتادة والموافقات التنظيمية",
-        "أعادت صورة هايلي بيبر أثناء وخز الوجه بالإبر الاهتمام بالممارسة فيما يبقى الدليل المباشر على التجديد محدوداً",
         "يجعل رمز «Simply Extraordinary» لحفل Met Gala ٢٠٢٧ الملابس والمواد اليومية نقطة انطلاق للتصميم المبتكر"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "١٩ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ١٩ ديسمبر"
+        "date": "٢٠ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٢٠ ديسمبر"
       }
     }
   },
   "homeStories": [
+    {
+      "id": "kylie-jenner-lob-haircut-2026",
+      "category": "celebrity-beauty hair haircut lob trend",
+      "tag": "زیبایی سلبریتی",
+      "title": "لوب کوتاه کایلی جنر (Kylie Jenner)؛ بازگشت مو به نزدیکی شانه",
+      "shortTitle": "لوب کوتاه کایلی جنر",
+      "summary": "کایلی جنر (Kylie Jenner) موهای قهوه‌ای خود را تا کمی پایین‌تر از شانه کوتاه کرد؛ تغییری واقعی و کم‌اغراق که موج لوب‌های کوتاه ۲۰۲۶ را ادامه می‌دهد.",
+      "date": "۲۷ آذر ۱۴۰۵",
+      "image": "img/beauty-news/kylie-jenner-lob-haircut-2026.webp",
+      "alt": "نمای نزدیک کایلی جنر با موهای قهوه‌ای صاف و لوب کوتاه تا کمی پایین‌تر از شانه",
+      "locales": {
+        "en": {
+          "tag": "Celebrity beauty",
+          "title": "Kylie Jenner trades extra-long hair for a shoulder-skimming lob",
+          "shortTitle": "Kylie Jenner’s shorter lob",
+          "summary": "Kylie Jenner has cut her brunette hair to just below the shoulders, extending 2026’s move toward shorter, more wearable celebrity cuts.",
+          "date": "18 December 2026",
+          "alt": "Close view of Kylie Jenner with sleek brunette hair cut into a lob that falls just below her shoulders"
+        },
+        "tr": {
+          "tag": "Ünlü güzelliği",
+          "title": "Kylie Jenner ekstra uzun saçlarından omuzlara yaklaşan loba geçti",
+          "shortTitle": "Kylie Jenner’ın kısa lobu",
+          "summary": "Kylie Jenner, kahverengi saçlarını omuzların hemen altına kadar kestirdi; bu görünüm 2026’da daha kısa ve kullanışlı ünlü kesimlerine yönelişi sürdürüyor.",
+          "date": "18 Aralık 2026",
+          "alt": "Omuzlarının hemen altına inen düz kahverengi lobuyla Kylie Jenner’ın yakın görünümü"
+        },
+        "ar": {
+          "tag": "جمال المشاهير",
+          "title": "كايلي جينر تستبدل الشعر الطويل جداً بقصة لوب تلامس الكتفين",
+          "shortTitle": "قصة اللوب الأقصر لكايلي جينر",
+          "summary": "قصّت كايلي جينر شعرها البني ليصل إلى ما دون الكتفين بقليل، مواصلة اتجاه ٢٠٢٦ نحو قصات أقصر وأكثر مرونة لدى المشاهير.",
+          "date": "١٨ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لكايلي جينر بشعر بني أملس مقصوص على هيئة لوب يصل إلى ما دون الكتفين بقليل"
+        }
+      }
+    },
     {
       "id": "pg-drmtlgy-acquisition-2026",
       "category": "beauty-business skincare dermocosmetics acquisition industry-trend",
@@ -179,43 +217,6 @@
           "summary": "تعتزم P&G إضافة علامة DRMTLGY للعناية بالبشرة إلى محفظة الجمال، في صفقة ما زالت خاضعة لشروط الإغلاق المعتادة والموافقات التنظيمية.",
           "date": "١٦ ديسمبر ٢٠٢٦",
           "alt": "ثلاثة منتجات للعناية بالبشرة من DRMTLGY تشمل مصلاً ومرطباً ملوناً بعامل حماية وكريم ليل بين أدوات زجاجية مخبرية"
-        }
-      }
-    },
-    {
-      "id": "hailey-bieber-facial-acupuncture-2026",
-      "category": "celebrity-beauty skincare facial-acupuncture wellness evidence",
-      "tag": "زیبایی سلبریتی",
-      "title": "هیلی بیبر (Hailey Bieber) و طب سوزنی صورت؛ ترندی با شواهد زیبایی محدود",
-      "shortTitle": "طب سوزنی صورت هیلی بیبر",
-      "summary": "انتشار تصویر طب سوزنی صورت هیلی بیبر (Hailey Bieber) دوباره این روش را به مرکز توجه آورده؛ اما مرور علمی تازه می‌گوید شواهد مستقیم بازسازی کلاژن و الاستین هنوز کافی نیست.",
-      "date": "۲۶ آذر ۱۴۰۵",
-      "image": "img/beauty-news/hailey-bieber-facial-acupuncture-2026.webp",
-      "alt": "نمای نزدیک هیلی بیبر در حال طب سوزنی صورت با سوزن‌های ظریف روی پیشانی و کنار صورت",
-      "locales": {
-        "en": {
-          "tag": "Celebrity beauty",
-          "title": "Hailey Bieber puts facial acupuncture in focus—while cosmetic evidence remains limited",
-          "shortTitle": "Hailey Bieber’s facial acupuncture",
-          "summary": "Hailey Bieber’s facial-acupuncture photo has renewed attention on the practice, but a recent scientific review says direct evidence for rebuilding collagen or elastin remains insufficient.",
-          "date": "17 December 2026",
-          "alt": "Close view of Hailey Bieber during facial acupuncture, with fine needles placed across her forehead and beside her face"
-        },
-        "tr": {
-          "tag": "Ünlü güzelliği",
-          "title": "Hailey Bieber yüz akupunkturunu gündeme taşıdı; kozmetik kanıtlar hâlâ sınırlı",
-          "shortTitle": "Hailey Bieber’ın yüz akupunkturu",
-          "summary": "Hailey Bieber’ın yüz akupunkturu fotoğrafı yönteme ilgiyi yeniden artırdı; ancak yeni bir bilimsel derleme, kolajen ya da elastinin yeniden yapılanmasına ilişkin doğrudan kanıtın yetersiz olduğunu belirtiyor.",
-          "date": "17 Aralık 2026",
-          "alt": "Alnına ve yüzünün yanına ince iğneler yerleştirilmiş halde yüz akupunkturu yaptıran Hailey Bieber’ın yakın görünümü"
-        },
-        "ar": {
-          "tag": "جمال المشاهير",
-          "title": "هايلي بيبر تعيد الوخز بالإبر للوجه إلى الواجهة بينما تبقى الأدلة التجميلية محدودة",
-          "shortTitle": "وخز الوجه بالإبر لدى هايلي بيبر",
-          "summary": "أعادت صورة هايلي بيبر أثناء الوخز بالإبر للوجه الاهتمام بهذه الممارسة، لكن مراجعة علمية حديثة تقول إن الدليل المباشر على إعادة بناء الكولاجين أو الإيلاستين ما زال غير كافٍ.",
-          "date": "١٧ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لهايلي بيبر أثناء الوخز بالإبر للوجه مع إبر رفيعة موزعة على الجبهة وجانب الوجه"
         }
       }
     },
@@ -257,5 +258,6 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-19a"
+  "homeStoriesVersion": "2026-12-20a"
 }
+
