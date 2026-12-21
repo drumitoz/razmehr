@@ -1,7 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-20a",
+  "version": "2026-12-21a",
   "files": [
+    "beauty-news-2026-12-21.js",
     "beauty-news-2026-12-20.js",
     "beauty-news-2026-12-19.js",
     "beauty-news-2026-12-18.js",
@@ -84,102 +85,102 @@
     "beauty-news-2026-09-10.js"
   ],
   "homeStoryIds": [
-    "kylie-jenner-lob-haircut-2026",
+    "charli-xcx-snl-smoky-eye-2026",
     "pg-drmtlgy-acquisition-2026",
     "met-gala-2027-simply-extraordinary"
   ],
   "latestStoryIds": [
-    "kylie-jenner-lob-haircut-2026",
+    "charli-xcx-snl-smoky-eye-2026",
     "pg-drmtlgy-acquisition-2026",
     "met-gala-2027-simply-extraordinary"
   ],
-  "latestLabel": "منتخب ۲۹ آذر ۱۴۰۵",
+  "latestLabel": "منتخب ۳۰ آذر ۱۴۰۵",
   "ticker": [
-    "کایلی جنر (Kylie Jenner) موهای قهوه‌ای خود را به یک لوب صاف نزدیک شانه کوتاه کرد",
+    "چشم دودی ساتنی چارلی ایکس‌سی‌ایکس (Charli XCX) در SNL، گرنج را با پوست سبک و لب خنثی متعادل کرد",
     "پی‌اندجی (P&G) قصد خرید دی‌آر‌ام‌تی‌ال‌جی (DRMTLGY) را دارد؛ تکمیل معامله هنوز به تأییدهای نظارتی وابسته است",
     "مت‌گالا ۲۰۲۷ با کد پوشش «فوق‌العاده ساده» لباس‌ها و مواد روزمره را نقطه آغاز طراحی خلاقانه قرار می‌دهد"
   ],
   "issue": {
     "label": "شماره این هفته",
-    "date": "۲۹ آذر ۱۴۰۵",
-    "updated": "به‌روزرسانی: ۲۹ آذر"
+    "date": "۳۰ آذر ۱۴۰۵",
+    "updated": "به‌روزرسانی: ۳۰ آذر"
   },
   "locales": {
     "en": {
-      "latestLabel": "Editor’s picks · 20 December 2026",
+      "latestLabel": "Editor’s picks · 21 December 2026",
       "ticker": [
-        "Kylie Jenner has cut her brunette hair into a sleek, shoulder-skimming lob",
+        "Charli XCX’s satin smoky eye at SNL balanced modern grunge with light skin and a muted lip",
         "P&G plans to acquire DRMTLGY, with completion still subject to customary conditions and regulatory approval",
         "The 2027 Met Gala’s “Simply Extraordinary” dress code turns everyday clothes and materials into a starting point for inventive design"
       ],
       "issue": {
         "label": "This week’s issue",
-        "date": "20 December 2026",
-        "updated": "Updated 20 December"
+        "date": "21 December 2026",
+        "updated": "Updated 21 December"
       }
     },
     "tr": {
-      "latestLabel": "Editörün seçtikleri · 20 Aralık 2026",
+      "latestLabel": "Editörün seçtikleri · 21 Aralık 2026",
       "ticker": [
-        "Kylie Jenner kahverengi saçlarını omuzlara yaklaşan düz bir loba kestirdi",
+        "Charli XCX’in SNL’deki saten dumanlı gözü modern grunge’ı hafif ten ve geri planda kalan dudakla dengeledi",
         "P&G, DRMTLGY’yi satın almayı planlıyor; işlemin tamamlanması olağan koşullara ve düzenleyici onaylara bağlı",
         "2027 Met Gala’nın “Simply Extraordinary” kıyafet kodu gündelik giysi ve malzemeleri yaratıcı tasarımın çıkış noktasına taşıyor"
       ],
       "issue": {
         "label": "Bu haftanın sayısı",
-        "date": "20 Aralık 2026",
-        "updated": "Güncelleme: 20 Aralık"
+        "date": "21 Aralık 2026",
+        "updated": "Güncelleme: 21 Aralık"
       }
     },
     "ar": {
-      "latestLabel": "اختيارات التحرير · ٢٠ ديسمبر ٢٠٢٦",
+      "latestLabel": "اختيارات التحرير · ٢١ ديسمبر ٢٠٢٦",
       "ticker": [
-        "قصّت كايلي جينر شعرها البني على هيئة لوب أملس يلامس الكتفين",
+        "وازنت العين الدخانية الساتانية لتشارلي إكس سي إكس في SNL بين الغرنج الحديث والبشرة الخفيفة والشفاه الهادئة",
         "تعتزم P&G شراء DRMTLGY، فيما يبقى إتمام الصفقة خاضعاً للشروط المعتادة والموافقات التنظيمية",
         "يجعل رمز «Simply Extraordinary» لحفل Met Gala ٢٠٢٧ الملابس والمواد اليومية نقطة انطلاق للتصميم المبتكر"
       ],
       "issue": {
         "label": "عدد هذا الأسبوع",
-        "date": "٢٠ ديسمبر ٢٠٢٦",
-        "updated": "تحديث: ٢٠ ديسمبر"
+        "date": "٢١ ديسمبر ٢٠٢٦",
+        "updated": "تحديث: ٢١ ديسمبر"
       }
     }
   },
   "homeStories": [
     {
-      "id": "kylie-jenner-lob-haircut-2026",
-      "category": "celebrity-beauty hair haircut lob trend",
-      "tag": "زیبایی سلبریتی",
-      "title": "لوب کوتاه کایلی جنر (Kylie Jenner)؛ بازگشت مو به نزدیکی شانه",
-      "shortTitle": "لوب کوتاه کایلی جنر",
-      "summary": "کایلی جنر (Kylie Jenner) موهای قهوه‌ای خود را تا کمی پایین‌تر از شانه کوتاه کرد؛ تغییری واقعی و کم‌اغراق که موج لوب‌های کوتاه ۲۰۲۶ را ادامه می‌دهد.",
-      "date": "۲۷ آذر ۱۴۰۵",
-      "image": "img/beauty-news/kylie-jenner-lob-haircut-2026.webp",
-      "alt": "نمای نزدیک کایلی جنر با موهای قهوه‌ای صاف و لوب کوتاه تا کمی پایین‌تر از شانه",
+      "id": "charli-xcx-snl-smoky-eye-2026",
+      "category": "celebrity-beauty makeup smoky-eye satin-grunge global-event",
+      "tag": "میکاپ سلبریتی",
+      "title": "چشم دودی ساتنی چارلی ایکس‌سی‌ایکس (Charli XCX) در SNL",
+      "shortTitle": "چشم دودی ساتنی چارلی ایکس‌سی‌ایکس",
+      "summary": "چارلی ایکس‌سی‌ایکس (Charli XCX) برای اجرای SNL یک چشم دودی مشکی–خاکستری با درخشش ساتنی، پوست سبک و لب خنثی انتخاب کرد؛ نمونه‌ای تازه از گرنج کنترل‌شده.",
+      "date": "۲۸ آذر ۱۴۰۵",
+      "image": "img/beauty-news/charli-xcx-snl-smoky-eye-2026.webp",
+      "alt": "نمای نزدیک صورت چارلی ایکس‌سی‌ایکس با سایه دودی مشکی و خاکستری ساتنی، خط چشم محو و پوست طبیعی",
       "locales": {
         "en": {
-          "tag": "Celebrity beauty",
-          "title": "Kylie Jenner trades extra-long hair for a shoulder-skimming lob",
-          "shortTitle": "Kylie Jenner’s shorter lob",
-          "summary": "Kylie Jenner has cut her brunette hair to just below the shoulders, extending 2026’s move toward shorter, more wearable celebrity cuts.",
-          "date": "18 December 2026",
-          "alt": "Close view of Kylie Jenner with sleek brunette hair cut into a lob that falls just below her shoulders"
+          "tag": "Celebrity makeup",
+          "title": "Charli XCX brings a satin smoky eye to SNL",
+          "shortTitle": "Charli XCX’s satin smoky eye",
+          "summary": "For her SNL performance, Charli XCX paired a black-and-grey satin smoky eye with light skin and a muted lip—a fresh example of controlled modern grunge.",
+          "date": "19 December 2026",
+          "alt": "Close view of Charli XCX wearing black and satin-grey smoky shadow, softly diffused liner and natural-looking skin"
         },
         "tr": {
-          "tag": "Ünlü güzelliği",
-          "title": "Kylie Jenner ekstra uzun saçlarından omuzlara yaklaşan loba geçti",
-          "shortTitle": "Kylie Jenner’ın kısa lobu",
-          "summary": "Kylie Jenner, kahverengi saçlarını omuzların hemen altına kadar kestirdi; bu görünüm 2026’da daha kısa ve kullanışlı ünlü kesimlerine yönelişi sürdürüyor.",
-          "date": "18 Aralık 2026",
-          "alt": "Omuzlarının hemen altına inen düz kahverengi lobuyla Kylie Jenner’ın yakın görünümü"
+          "tag": "Ünlü makyajı",
+          "title": "Charli XCX, SNL sahnesine saten dumanlı göz makyajıyla çıktı",
+          "shortTitle": "Charli XCX’in saten dumanlı gözü",
+          "summary": "Charli XCX, SNL performansında siyah-gri saten dumanlı gözü hafif ten ve geri planda kalan dudakla dengeledi; kontrollü modern grunge için güncel bir örnek sundu.",
+          "date": "19 Aralık 2026",
+          "alt": "Siyah ve saten gri dumanlı far, yumuşakça dağıtılmış göz kalemi ve doğal görünümlü tenle Charli XCX’in yakın görünümü"
         },
         "ar": {
-          "tag": "جمال المشاهير",
-          "title": "كايلي جينر تستبدل الشعر الطويل جداً بقصة لوب تلامس الكتفين",
-          "shortTitle": "قصة اللوب الأقصر لكايلي جينر",
-          "summary": "قصّت كايلي جينر شعرها البني ليصل إلى ما دون الكتفين بقليل، مواصلة اتجاه ٢٠٢٦ نحو قصات أقصر وأكثر مرونة لدى المشاهير.",
-          "date": "١٨ ديسمبر ٢٠٢٦",
-          "alt": "لقطة قريبة لكايلي جينر بشعر بني أملس مقصوص على هيئة لوب يصل إلى ما دون الكتفين بقليل"
+          "tag": "مكياج المشاهير",
+          "title": "تشارلي إكس سي إكس تقدم عيناً دخانية ساتانية على مسرح SNL",
+          "shortTitle": "العين الدخانية الساتانية لتشارلي إكس سي إكس",
+          "summary": "وازنت تشارلي إكس سي إكس في عرض SNL بين عين دخانية ساتانية بالأسود والرمادي وبشرة خفيفة وشفاه هادئة، في مثال حديث على الغرنج المنضبط.",
+          "date": "١٩ ديسمبر ٢٠٢٦",
+          "alt": "لقطة قريبة لتشارلي إكس سي إكس بظلال دخانية سوداء ورمادية ساتانية وكحل مموه وبشرة طبيعية"
         }
       }
     },
@@ -258,6 +259,6 @@
       }
     }
   ],
-  "homeStoriesVersion": "2026-12-20a"
+  "homeStoriesVersion": "2026-12-21a"
 }
 
