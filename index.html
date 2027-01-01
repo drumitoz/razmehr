@@ -1213,6 +1213,8 @@ body.lang-en .picker-close,body.lang-tr .picker-close{right:18px}
 }
 .pick-ico svg{width:22px;height:22px}
 .pick-wa .pick-ico{background:#25D366}
+.pick-book{border-color:var(--sage)}
+.pick-book .pick-ico{background:linear-gradient(135deg,var(--sage-deep),var(--sage))}
 .pick-call .pick-ico{background:linear-gradient(135deg,#4E6FC0,#3E8ABF)}
 .pick-sms .pick-ico{background:linear-gradient(135deg,#C2A35E,#B08F45)}
 .pick-bale .pick-ico{background:#1FA0FF}
@@ -1467,6 +1469,10 @@ body.lang-en .wa-float,body.lang-tr .wa-float{right:30px}
     font-size:14.5px;font-weight:600;
   }
   .menu-foot .mf-wa svg{width:19px;height:19px}
+  .menu-foot .mf-row{display:flex;gap:10px}
+  .menu-foot .mf-row a::before{display:none}
+  .menu-foot .mf-row .mf-wa{flex:1;white-space:nowrap}
+  .menu-foot .mf-book{background:var(--gold);color:var(--ink)}
   .menu-foot .mf-ig{
     display:flex;align-items:center;justify-content:center;gap:8px;
     margin-top:11px;color:rgba(247,243,234,.6);font-size:12.5px;
@@ -1672,10 +1678,16 @@ body.lang-en .wa-float,body.lang-tr .wa-float{right:30px}
       <a href="yazd-fa.html" data-lang="fa">یزد در گذر زمان</a><a href="yazd-tr.html" data-lang="tr">Zaman İçinde Yezd</a><a href="yazd-en.html" data-lang="en">Yazd Through Time</a><a href="yazd-ar.html" data-lang="ar">يزد عبر الزمن</a>
       <a href="#contact" data-lang="fa">تماس</a><a href="#contact" data-lang="tr">İletişim</a><a href="#contact" data-lang="en">Contact</a>
       <div class="menu-foot">
+        <div class="mf-row">
+        <a href="https://razmehr.omidapp.com/?utm_source=site_button#book" target="_blank" rel="noopener" class="mf-wa mf-book">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          <span data-lang="fa">نوبت آنلاین</span><span data-lang="tr">Online Randevu</span><span data-lang="en">Book Online</span>
+        </a>
         <a href="https://wa.me/989367737214" target="_blank" class="mf-wa">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.5 15.3L2 22l4.8-1.5A10 10 0 1012 2z"/></svg>
-          <span data-lang="fa">رزرو نوبت در واتساپ</span><span data-lang="tr">WhatsApp'tan Randevu</span><span data-lang="en">Book on WhatsApp</span>
+          <span data-lang="fa">واتساپ</span><span data-lang="tr">WhatsApp</span><span data-lang="en">WhatsApp</span>
         </a>
+        </div>
         <a href="https://www.instagram.com/razmehracademy" target="_blank" class="mf-ig">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
           @razmehracademy
@@ -2458,6 +2470,10 @@ const CONFIG = {
       phone: "09367737214",            // تماس مستقیم و پیامک
       whatsapp: "989367737214",        // واتساپ (۹۸ + شماره بدون صفر)
       bale: "",                        // آی‌دی بله (مثلاً: razmehr) — فعلاً خالی
+      // نوبت آنلاین در امیداپ. برای خاموش کردن، فقط "" بگذارید؛ واتساپ و تماس مثل قبل می‌ماند.
+      booking: "https://razmehr.omidapp.com/?utm_source=site_button#book",
+      // خدمت‌هایی که همین حالا در امیداپ نوبت آنلاین دارند (کد عکس هر خدمت). هر خدمتی آنجا اضافه شد، کدش را اینجا بنویسید.
+      bookable: ["kutahi", "mikap", "nakhon"],
       eitaa: ""                        // آی‌دی ایتا — فعلاً خالی
     },
     education: {
@@ -2713,7 +2729,7 @@ function renderServices(){
         <div class="svc-info"><h4>${s.title[lang]}</h4><p>${s.desc[lang]}</p></div>
       </div>
       <div class="svc-actions">
-        <button class="svc-btn svc-btn-book" onclick="bookService('${encodeURIComponent(s.title[lang])}')">
+        <button class="svc-btn svc-btn-book" onclick="bookService('${encodeURIComponent(s.title[lang])}','${s.img}')">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
           <span>${lang==='fa'?'رزرو و تماس':lang==='tr'?'Randevu':'Book'}</span>
         </button>
@@ -2965,7 +2981,7 @@ function checkout(){
    presetMsg: پیام آماده (اختیاری)؛ اگر نبود، پیام پیش‌فرض ساخته می‌شود
    ═══════════════════════════════════════════════════════════ */
 let pickerMsg = "";
-function openContactPicker(kind, presetMsg){
+function openContactPicker(kind, presetMsg, online){
   const cfg = CONFIG.contact[kind] || CONFIG.contact.service;
   pickerMsg = presetMsg || {
     fa:`سلام رازمهر عزیز 🌿\nبرای ${kind==='education'?'آموزش و ثبت‌نام دوره':'رزرو نوبت و خدمات'} می‌خواهم راهنمایی بگیرم.`,
@@ -2975,6 +2991,14 @@ function openContactPicker(kind, presetMsg){
 
   const enc = encodeURIComponent(pickerMsg);
   const opts = [];
+
+  // نوبت آنلاین (امیداپ): فقط برای نوبت، نه برای سفارش محصول و دوره
+  if(cfg.booking && (online || !presetMsg)) opts.push(`
+    <a class="pick-opt pick-book" href="${cfg.booking}" target="_blank" rel="noopener" onclick="closeContactPicker()">
+      <span class="pick-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></span>
+      <span class="pick-txt"><h4>${lang==='fa'?'نوبت آنلاین':lang==='tr'?'Online Randevu':'Book Online'}</h4><p>${lang==='fa'?'انتخاب روز و ساعت':lang==='tr'?'Gün ve saat seçin':'Pick a day and time'}</p></span>
+      <svg class="pick-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>`);
 
   // واتساپ
   if(cfg.whatsapp) opts.push(`
@@ -3196,15 +3220,15 @@ function submitContactForm(e){
   let msg = `${L.greet}\n\n${L.nm}: ${name}\n${L.ph}: ${phone}\n${L.sb}: ${subject}`;
   if(note) msg += `\n${L.ms}: ${note}`;
 
-  openContactPicker(kind, msg);
+  openContactPicker(kind, msg, ["رزرو نوبت خدمات","Hizmet Randevusu","Service Booking"].includes(subject));
 }
 
-function bookService(title){
+function bookService(title, key){
   const t = decodeURIComponent(title);
   const msg = {fa:`سلام رازمهر عزیز 🌿\nمی‌خواهم برای «${t}» نوبت رزرو کنم.`,
                tr:`Merhaba Razmehr 🌿\n"${t}" için randevu almak istiyorum.`,
                en:`Hello Razmehr 🌿\nI'd like to book an appointment for "${t}".`}[lang];
-  openContactPicker('service', msg);
+  openContactPicker('service', msg, CONFIG.contact.service.bookable.includes(key));
 }
 
 /* =========================================================
